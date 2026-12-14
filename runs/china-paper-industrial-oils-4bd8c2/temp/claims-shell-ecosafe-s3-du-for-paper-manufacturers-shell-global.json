@@ -1,0 +1,34 @@
+[
+  {
+    "claim": "PAG fluid addresses high-temperature hydraulic and gear systems.",
+    "stance": "neutral",
+    "stance_target": "Annual oil demand must distinguish inventory, service interval, leakage, filters, grease and fuel",
+    "evidence_type": "anecdotal",
+    "scope_conditions": "Manufacturer-specific examples or laboratory data, not China-wide annual intensity",
+    "quoted_support": "Shell EcoSafe S3 DU is a polyalkylene glycol (PAG)-based hydraulic and gear fluid designed for paper mills operating in high-temperature, high-risk environments.",
+    "numbers": [],
+    "entities": [
+      "shell-ecosafe-s3-du-for-paper-manufacturers-shell-global"
+    ],
+    "time_period": "source-specific",
+    "region": "global/not China-specific",
+    "confidence": "medium",
+    "source_note_id": "shell-ecosafe-s3-du-for-paper-manufacturers-shell-global"
+  },
+  {
+    "claim": "Up to 6,000 hours TOST life3 and more than 600-minute RPVOT4 support longer oil drain intervals and reduced maintenance requirements.",
+    "stance": "neutral",
+    "stance_target": "Annual oil demand must distinguish inventory, service interval, leakage, filters, grease and fuel",
+    "evidence_type": "anecdotal",
+    "scope_conditions": "Manufacturer-specific examples or laboratory data, not China-wide annual intensity",
+    "quoted_support": "Up to 6,000 hours TOST life3 and more than 600-minute RPVOT4 support longer oil drain intervals and reduced maintenance requirements.",
+    "numbers": [],
+    "entities": [
+      "shell-ecosafe-s3-du-for-paper-manufacturers-shell-global"
+    ],
+    "time_period": "source-specific",
+    "region": "global/not China-specific",
+    "confidence": "medium",
+    "source_note_id": "shell-ecosafe-s3-du-for-paper-manufacturers-shell-global"
+  }
+]

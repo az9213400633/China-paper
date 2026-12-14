@@ -1,0 +1,32 @@
+[
+    {
+        "claim":  "Integrated producers operate distinct paper, pulping and utility assets; intermediate pulp and finished paper tonnage must be separated.",
+        "sources":  [
+                        "2025-年年度报告全文",
+                        "annual-report-2",
+                        "environmental",
+                        "五洲特种纸业集团股份有限公司2025-年年度报告"
+                    ],
+        "independent_issuer_families":  4
+    },
+    {
+        "claim":  "Water/contamination control and appropriate oils affect service life; inventory is not annual fresh-oil consumption.",
+        "sources":  [
+                        "t-r-i-b-o-l-o-g-y-l-u-b-r-i-c-at-i-o-n-t-e-c-h-n-o-l-o-g-y",
+                        "efficient-lubricant",
+                        "read-our-winning-case-studies-shell-global",
+                        "c-a-s-e-s-t-u-d-y"
+                    ],
+        "independent_families":  4
+    },
+    {
+        "claim":  "Large producers and output concentrate geographically; regional plant targeting must exclude converting and distinguish operating status.",
+        "sources":  [
+                        "2025-年广东省造纸行业运行情况",
+                        "浙江省造纸行业2024年运行报告-纸业观察网-资讯中心",
+                        "2025年福建省造纸行业产销运行概况-纸业观察网-资讯中心",
+                        "河南纸业2024年运行概况及2025年发展展望-纸业观察网-资讯中心"
+                    ],
+        "independent_regional_families":  4
+    }
+]

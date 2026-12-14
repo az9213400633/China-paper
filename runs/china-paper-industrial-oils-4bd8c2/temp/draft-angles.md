@@ -1,0 +1,5 @@
+{
+    "c":  "Practitioner-optimized: build a credible named-account and geographic targeting plan with equipment/oil families, active versus project status and conditional obtainable volume. Show how a supplier turns national uncertainty into site-qualified opportunities, while covering all five asks.",
+    "b":  "Depth-optimized: defend the strongest countercase to output-proportional market sizing, then construct transparent oil mass balances and low/base/high scenarios that still answer potential volume. Focus on renewal, net loss, shared reservoirs, missing calender/pulp scope and sensitivity; do not stop at methodological refusal.",
+    "a":  "Breadth-optimized: cover all five user asks with concrete segment/province/site tables and dated capacities; distinguish companies, geographic bases, physical mills and machines. Develop a conditional full-industrial-oil potential estimate with every unknown scaling assumption exposed."
+}

@@ -1,0 +1,64 @@
+{
+    "scope_conditions":  [
+                             "Китай: отдельно материковая территория и прочие территории при наличии данных",
+                             "ЦБП означает целлюлозно-бумажные предприятия: целлюлоза, бумага, картон, tissue, специальные бумаги; отделить конвертинг и упаковку",
+                             "Учитывать последние доступные полные годовые данные на 4 декабря 2026; годы обозначать",
+                             "Масла: циркуляционные, гидравлические, редукторные, компрессорные, турбинные и иные применимые; пластичные смазки отдельно",
+                             "Не складывать целлюлозу и бумагу с двойным учетом интегрированных заводов; отличать компании, предприятия, площадки и машины",
+                             "Объем масел — годовые закупки/расход т/год и л/год с явной плотностью; первичная заправка отдельно; low/base/high и чувствительность; технический рынок и достижимый объем отдельно"
+                         ],
+    "citation_style":  "wikilink",
+    "sub_questions":  [
+                          "Сколько целлюлозно-бумажных предприятий и физических площадок работает в Китае?",
+                          "Каковы установленные мощности, фактическое производство и загрузка?",
+                          "Как распределяются предприятия по сегментам и специализации?",
+                          "Где расположены предприятия и основные кластеры?",
+                          "Каков потенциальный годовой объем индустриальных масел по типам, сегментам и регионам?"
+                      ],
+    "levers":  {
+                   "inference_depth":  "deep",
+                   "domain_notes":  "Prefer China Paper Association annual reports, NBS statistics, provincial disclosures, company filings and OEM lubrication documentation in Chinese and English. Separate installed capacity from output and company counts from physical mills. Demand intensity must have sourced evidence or be explicitly scenario assumptions; dates and geographical boundaries must be stated.",
+                   "rationale":  {
+                                     "register":  "Analysis of industrial lubricant opportunity",
+                                     "inference_depth":  "Plant counts and lubricant annual consumption require gray literature and engineering triangulation"
+                                 },
+                   "register_confidence":  "high",
+                   "register":  "analyze"
+               },
+    "pipeline_tier":  "full",
+    "time_horizons":  [
+                          "годовое потребление при текущем парке предприятий"
+                      ],
+    "required_section_headings":  [
+                                      "## Количество ЦБП в Китае",
+                                      "## Мощности и фактическое производство",
+                                      "## Сегментация и специализация",
+                                      "## Географическое расположение",
+                                      "## Потенциальный объем индустриальных масел"
+                                  ],
+    "required_formats":  [
+
+                         ],
+    "required_sections":  [
+
+                          ],
+    "response_format":  "structured",
+    "time_periods":  [
+
+                     ],
+    "entities":  [
+                     {
+                         "name":  "ЦБП Китая",
+                         "required_fields":  [
+                                                 "число предприятий",
+                                                 "физические площадки",
+                                                 "мощность",
+                                                 "сегментация",
+                                                 "специализация",
+                                                 "география",
+                                                 "годовое потребление масел"
+                                             ],
+                         "type":  "industry"
+                     }
+                 ]
+}

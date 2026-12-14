@@ -1,0 +1,18 @@
+[
+  {
+    "claim": "Lee Man ESG sample covers only70% of group capacity",
+    "quoted_support": "The annual production capacities of above-\nmentioned plants accounted for nearly 70% of all plants of the \nGroup",
+    "numbers": [
+      "70%"
+    ],
+    "source_note_id": "annual-report-2",
+    "stance": "neutral",
+    "stance_target": "Group boundaries matter",
+    "evidence_type": "statistical",
+    "scope_conditions": "Issuer disclosure; group scopes include overseas assets",
+    "entities": [],
+    "time_period": "2025",
+    "region": "China plus overseas",
+    "confidence": "high"
+  }
+]

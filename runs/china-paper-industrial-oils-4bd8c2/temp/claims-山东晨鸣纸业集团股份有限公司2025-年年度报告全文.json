@@ -1,0 +1,50 @@
+[
+  {
+    "claim": "本报告期内，公司完成机制纸产量109万吨、销量100万吨，实现营业收入人民币61.87亿元，实现归属于上市公司股东的净利润亏损82.96亿元。",
+    "stance": "neutral",
+    "stance_target": "China pulp paper operating capacity and oil demand exposure",
+    "evidence_type": "statistical",
+    "scope_conditions": "Company or provincial report; distinguish installed, projected, and actual output",
+    "quoted_support": "本报告期内，公司完成机制纸产\n量109万吨、销量100万吨，实现营业收入人民币61.87亿元，实现归属于上市公司股东的净利润亏损82.96亿元。",
+    "numbers": [],
+    "entities": [
+      "山东晨鸣纸业集团股份有限公司2025-年年度报告全文"
+    ],
+    "time_period": "2025/2026",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "山东晨鸣纸业集团股份有限公司2025-年年度报告全文"
+  },
+  {
+    "claim": "本报告期内，公司黄冈生产基地正常生产，寿光生产基地、江西生产基地及吉林生产基地在2025年前三季度基本处于停产状态，湛江生产基地全年停产，期间停工损失及检修费用同比增加，机制纸产销量同比下滑较大，影响收入、利润；",
+    "stance": "neutral",
+    "stance_target": "China pulp paper operating capacity and oil demand exposure",
+    "evidence_type": "statistical",
+    "scope_conditions": "Company or provincial report; distinguish installed, projected, and actual output",
+    "quoted_support": "本报告期内，公司黄冈生产基地正常生产，寿光生产基地、江西生产基地及吉林生产基地在2025年前三季度基本处于\n停产状态，湛江生产基地全年停产，期间停工损失及检修费用同比增加，机制纸产销量同比下滑较大，影响收入、利润；",
+    "numbers": [],
+    "entities": [
+      "山东晨鸣纸业集团股份有限公司2025-年年度报告全文"
+    ],
+    "time_period": "2025/2026",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "山东晨鸣纸业集团股份有限公司2025-年年度报告全文"
+  },
+  {
+    "claim": "2025年，在全体干部职工的不懈努力下，黄冈生产基地保持稳定生产，寿光、江西、吉林三大生产基地陆续实现复工，截至本报告出具日，湛江生产基地顺利实现全面复工，公司造血功能逐步恢复，为维护市场份额、坚守品牌信誉、推动盈利修复奠定坚实基础。",
+    "stance": "neutral",
+    "stance_target": "China pulp paper operating capacity and oil demand exposure",
+    "evidence_type": "statistical",
+    "scope_conditions": "Company or provincial report; distinguish installed, projected, and actual output",
+    "quoted_support": "2025年，在全\n体干部职工的不懈努力下，黄冈生产基地保持稳定生产，寿光、江西、吉林三大生产基地陆续实现复工，截至本报告出具日，\n湛江生产基地顺利实现全面复工，公司造血功能逐步恢复，为维护市场份额、坚守品牌信誉、推动盈利修复奠定坚实基础。",
+    "numbers": [],
+    "entities": [
+      "山东晨鸣纸业集团股份有限公司2025-年年度报告全文"
+    ],
+    "time_period": "2025/2026",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "山东晨鸣纸业集团股份有限公司2025-年年度报告全文"
+  }
+]

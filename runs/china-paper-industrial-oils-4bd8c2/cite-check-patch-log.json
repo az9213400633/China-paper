@@ -1,0 +1,10 @@
+{
+  "total_findings": 2,
+  "applied": [
+    {"pair_index":42,"severity":"critical","location":"III.A, specialty-paper paragraph","change":"Moved Xianhe citation to the Xianhe equipment sentence; removed it from the Wuzhou sentence and retained Wuzhou's own annual report.","evidence":"Original Wuzhou annual-report product passages checked: food packaging, digital transfer paper and insulating electrolytic-capacitor paper."},
+    {"pair_index":39,"severity":"major","location":"III.A, packaging paragraph","change":"Moved CPA citation immediately after calculated packaging output/share and explicitly labeled the grammage/equipment reasoning analytical.","evidence":"Original CPA table confirms packaging component outputs; technical explanation is no longer attributed to CPA."}
+  ],
+  "skipped": [],
+  "conflicts": [],
+  "orchestrator_escalated": []
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "claim": "2012-11-07",
+    "stance": "neutral",
+    "stance_target": "Pulp paper mill oil types and application",
+    "evidence_type": "historical",
+    "scope_conditions": "Product mix only, no annual demand volume",
+    "quoted_support": "2012-11-07",
+    "numbers": [],
+    "entities": [
+      "2012gy095油品采购招标公告-福建省青山纸业股份有限公司"
+    ],
+    "time_period": "2012",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "2012gy095油品采购招标公告-福建省青山纸业股份有限公司"
+  },
+  {
+    "claim": "|  抗磨液压油  |  100#(DTE27)  |  208L/桶 原装桶  |",
+    "stance": "neutral",
+    "stance_target": "Pulp paper mill oil types and application",
+    "evidence_type": "historical",
+    "scope_conditions": "Product mix only, no annual demand volume",
+    "quoted_support": "|  抗磨液压油  |  100#(DTE27)  |  208L/桶 原装桶  |",
+    "numbers": [],
+    "entities": [
+      "2012gy095油品采购招标公告-福建省青山纸业股份有限公司"
+    ],
+    "time_period": "2012",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "2012gy095油品采购招标公告-福建省青山纸业股份有限公司"
+  },
+  {
+    "claim": "|  造纸机油  |  220#  |  208L/桶 原装桶  |",
+    "stance": "neutral",
+    "stance_target": "Pulp paper mill oil types and application",
+    "evidence_type": "historical",
+    "scope_conditions": "Product mix only, no annual demand volume",
+    "quoted_support": "|  造纸机油  |  220#  |  208L/桶 原装桶  |",
+    "numbers": [],
+    "entities": [
+      "2012gy095油品采购招标公告-福建省青山纸业股份有限公司"
+    ],
+    "time_period": "2012",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "2012gy095油品采购招标公告-福建省青山纸业股份有限公司"
+  },
+  {
+    "claim": "|  工业闭式齿轮油  |  EP680#  |  200L/桶 原装桶  |",
+    "stance": "neutral",
+    "stance_target": "Pulp paper mill oil types and application",
+    "evidence_type": "historical",
+    "scope_conditions": "Product mix only, no annual demand volume",
+    "quoted_support": "|  工业闭式齿轮油  |  EP680#  |  200L/桶 原装桶  |",
+    "numbers": [],
+    "entities": [
+      "2012gy095油品采购招标公告-福建省青山纸业股份有限公司"
+    ],
+    "time_period": "2012",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "2012gy095油品采购招标公告-福建省青山纸业股份有限公司"
+  }
+]

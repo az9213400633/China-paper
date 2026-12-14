@@ -1,0 +1,76 @@
+[
+  {
+    "claim": "Hubei commissioned0.6Mt paper and0.65Mt pulp inH12025",
+    "quoted_support": "In the first half of 2025, PMs of 0.6 million tonnes printing and writing paper, and 0.65 million tonnes wood pulp line commenced production at Jingzhou base in Hubei",
+    "numbers": [
+      "0.6 million tonnes",
+      "0.65 million tonnes"
+    ],
+    "stance": "supports",
+    "stance_target": "Capacity and geographic change",
+    "evidence_type": "historical",
+    "scope_conditions": "Company historical commissioning milestones",
+    "entities": [
+      "Nine Dragons"
+    ],
+    "time_period": "2025, historical as marked",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "major-milestones-nine-dragons-paper-holdings-limited"
+  },
+  {
+    "claim": "Hubei commissioned1.2Mt board and0.7Mt pulp inH22025",
+    "quoted_support": "In the second half of 2025, PM of 1.2 million tonnes bleached folding boxboard and 0.7 million tonnes wood pulp line commenced production at Jingzhou base in Hubei",
+    "numbers": [
+      "1.2 million tonnes",
+      "0.7 million tonnes"
+    ],
+    "stance": "supports",
+    "stance_target": "Capacity and geographic change",
+    "evidence_type": "historical",
+    "scope_conditions": "Company historical commissioning milestones",
+    "entities": [
+      "Nine Dragons"
+    ],
+    "time_period": "2025, historical as marked",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "major-milestones-nine-dragons-paper-holdings-limited"
+  },
+  {
+    "claim": "Beihai added0.7Mt printing-writing in2025",
+    "quoted_support": "In the second half of 2025, 0.7 million tonnes printing and writing paper commenced production at Beihai base in Guangxi.",
+    "numbers": [
+      "0.7 million tonnes"
+    ],
+    "stance": "supports",
+    "stance_target": "Capacity and geographic change",
+    "evidence_type": "historical",
+    "scope_conditions": "Company historical commissioning milestones",
+    "entities": [
+      "Nine Dragons"
+    ],
+    "time_period": "2025, historical as marked",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "major-milestones-nine-dragons-paper-holdings-limited"
+  },
+  {
+    "claim": "Inner Mongolia joint venture was divested2014",
+    "quoted_support": "the Group has disposed of all its interest in ND Xing An in 2014.",
+    "numbers": [
+      "2014"
+    ],
+    "stance": "supports",
+    "stance_target": "Capacity and geographic change",
+    "evidence_type": "historical",
+    "scope_conditions": "Company historical commissioning milestones",
+    "entities": [
+      "Nine Dragons"
+    ],
+    "time_period": "2025, historical as marked",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "major-milestones-nine-dragons-paper-holdings-limited"
+  }
+]

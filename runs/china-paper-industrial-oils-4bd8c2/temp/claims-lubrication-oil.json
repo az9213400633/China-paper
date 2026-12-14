@@ -1,0 +1,50 @@
+[
+  {
+    "claim": "PM4 lube tank13000litres",
+    "quoted_support": "The tank contains about 13,000 litres",
+    "numbers": [
+      "13000L"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "2000-2009",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "lubrication-oil"
+  },
+  {
+    "claim": "1400L/h is circulation pump flow",
+    "quoted_support": "a 1400 L/h circulation pump",
+    "numbers": [
+      "1400L/h"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "2000-2009",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "lubrication-oil"
+  },
+  {
+    "claim": "Removed0.5L/h is water",
+    "quoted_support": "an average amount \nof 0.5 litres of water per hour",
+    "numbers": [
+      "0.5L/h water"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "2000-2009",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "lubrication-oil"
+  }
+]

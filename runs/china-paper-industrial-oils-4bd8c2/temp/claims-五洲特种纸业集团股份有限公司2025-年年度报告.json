@@ -1,0 +1,58 @@
+[
+  {
+    "claim": "Wuzhou has 3 bases and 2.763 Mt design capacity.",
+    "stance": "neutral",
+    "stance_target": "China mill capacity geography and operational lubricant demand",
+    "evidence_type": "statistical",
+    "scope_conditions": "2025 company-specific disclosures",
+    "quoted_support": "公司拥有浙江、江西、湖北三大生产基地，截至2025 年末设计总产能达276.30 万吨，规模",
+    "numbers": [
+      "276.30 万吨",
+      "2025"
+    ],
+    "entities": [
+      "Wuzhou"
+    ],
+    "time_period": "2025",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "五洲特种纸业集团股份有限公司2025-年年度报告"
+  },
+  {
+    "claim": "Wuzhou Hubei packaging capacity is 0.98 Mt.",
+    "stance": "neutral",
+    "stance_target": "China mill capacity geography and operational lubricant demand",
+    "evidence_type": "statistical",
+    "scope_conditions": "2025 company-specific disclosures",
+    "quoted_support": "本报告期末，公司湖北基地\n已投产4 条工业包装纸产线，设计产能98 万吨。",
+    "numbers": [
+      "4",
+      "98 万吨"
+    ],
+    "entities": [
+      "Wuzhou"
+    ],
+    "time_period": "2025",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "五洲特种纸业集团股份有限公司2025-年年度报告"
+  },
+  {
+    "claim": "Wuzhou Jiangxi operating chemi-mechanical pulp scale is 0.30 Mt.",
+    "stance": "neutral",
+    "stance_target": "China mill capacity geography and operational lubricant demand",
+    "evidence_type": "statistical",
+    "scope_conditions": "2025 company-specific disclosures",
+    "quoted_support": "截至报告期末，江西基地年产30 万吨化机浆已满足公司食品包装材料系列和出",
+    "numbers": [
+      "30 万吨"
+    ],
+    "entities": [
+      "Wuzhou"
+    ],
+    "time_period": "2025",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "五洲特种纸业集团股份有限公司2025-年年度报告"
+  }
+]

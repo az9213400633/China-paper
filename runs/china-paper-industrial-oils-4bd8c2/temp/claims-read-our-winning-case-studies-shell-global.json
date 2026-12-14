@@ -1,0 +1,50 @@
+[
+  {
+    "claim": "A vendor paper-machine case shows1-to4year oil renewal extension.",
+    "stance": "neutral",
+    "stance_target": "Annual oil demand must distinguish inventory, service interval, leakage, filters, grease and fuel",
+    "evidence_type": "anecdotal",
+    "scope_conditions": "Manufacturer-specific examples or laboratory data, not China-wide annual intensity",
+    "quoted_support": "The new product has enabled the company to extend its oil drain interval from one to four years.",
+    "numbers": [],
+    "entities": [
+      "read-our-winning-case-studies-shell-global"
+    ],
+    "time_period": "source-specific",
+    "region": "global/not China-specific",
+    "confidence": "medium",
+    "source_note_id": "read-our-winning-case-studies-shell-global"
+  },
+  {
+    "claim": "Oil change costs are down by 80%, annual maintenance by 25% and downtime by 25%.",
+    "stance": "neutral",
+    "stance_target": "Annual oil demand must distinguish inventory, service interval, leakage, filters, grease and fuel",
+    "evidence_type": "anecdotal",
+    "scope_conditions": "Manufacturer-specific examples or laboratory data, not China-wide annual intensity",
+    "quoted_support": "Oil change costs are down by 80%, annual maintenance by 25% and downtime by 25%.",
+    "numbers": [],
+    "entities": [
+      "read-our-winning-case-studies-shell-global"
+    ],
+    "time_period": "source-specific",
+    "region": "global/not China-specific",
+    "confidence": "medium",
+    "source_note_id": "read-our-winning-case-studies-shell-global"
+  },
+  {
+    "claim": "The benefits associated with longer oil life have delivered estimated annual savings of US $47,000.1",
+    "stance": "neutral",
+    "stance_target": "Annual oil demand must distinguish inventory, service interval, leakage, filters, grease and fuel",
+    "evidence_type": "anecdotal",
+    "scope_conditions": "Manufacturer-specific examples or laboratory data, not China-wide annual intensity",
+    "quoted_support": "The benefits associated with longer oil life have delivered estimated annual savings of US $47,000.1",
+    "numbers": [],
+    "entities": [
+      "read-our-winning-case-studies-shell-global"
+    ],
+    "time_period": "source-specific",
+    "region": "global/not China-specific",
+    "confidence": "medium",
+    "source_note_id": "read-our-winning-case-studies-shell-global"
+  }
+]

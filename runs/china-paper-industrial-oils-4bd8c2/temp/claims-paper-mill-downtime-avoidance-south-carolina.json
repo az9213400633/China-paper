@@ -1,0 +1,50 @@
+[
+  {
+    "claim": "Pretreatment dosage5%",
+    "quoted_support": "treated the system with Mobil™ Solvancer® at a 5% treat rate",
+    "numbers": [
+      "5%"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "paper-mill-downtime-avoidance-south-carolina"
+  },
+  {
+    "claim": "3938gallons saved from avoided flushing",
+    "quoted_support": "48 hours of downtime avoided, 99 hours of reduced risk exposure, and 3,938 gallons of oil preserved.",
+    "numbers": [
+      "3938gallons"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "paper-mill-downtime-avoidance-south-carolina"
+  },
+  {
+    "claim": "Full oil change followed pretreatment",
+    "quoted_support": "After 4+ weeks of circulation, a full oil change to Mobil DTE™ PM 220 was completed",
+    "numbers": [
+      "4+weeks"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "paper-mill-downtime-avoidance-south-carolina"
+  }
+]

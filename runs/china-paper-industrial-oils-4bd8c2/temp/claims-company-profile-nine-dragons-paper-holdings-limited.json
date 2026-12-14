@@ -1,0 +1,56 @@
+[
+  {
+    "claim": "Group design capacity approximately25Mt",
+    "quoted_support": "The Group currently has an annual design production capacity of approximately 25 million tonnes and over 25,000 employees.",
+    "numbers": [
+      "25 million tonnes"
+    ],
+    "stance": "neutral",
+    "stance_target": "Physical mill capacity and geography",
+    "evidence_type": "statistical",
+    "scope_conditions": "Company website snapshot; group includes overseas except Dongguan-specific data",
+    "entities": [
+      "Nine Dragons"
+    ],
+    "time_period": "FY2026/current December2026 snapshot",
+    "region": "China or global group as stated",
+    "confidence": "high",
+    "source_note_id": "company-profile-nine-dragons-paper-holdings-limited"
+  },
+  {
+    "claim": "Mainland production bases ten named cities",
+    "quoted_support": "Currently, Nine Dragons Paper has production bases in Dongguan, Taicang, Chongqing, Tianjin, Quanzhou, Shenyang, Leshan, Tangshan, Jingzhou and Beihai in China.",
+    "numbers": [
+      "10 named bases"
+    ],
+    "stance": "neutral",
+    "stance_target": "Physical mill capacity and geography",
+    "evidence_type": "statistical",
+    "scope_conditions": "Company website snapshot; group includes overseas except Dongguan-specific data",
+    "entities": [
+      "Nine Dragons"
+    ],
+    "time_period": "FY2026/current December2026 snapshot",
+    "region": "China or global group as stated",
+    "confidence": "high",
+    "source_note_id": "company-profile-nine-dragons-paper-holdings-limited"
+  },
+  {
+    "claim": "Packaging bases separate from paper mills",
+    "quoted_support": "The Group has also established 9 downstream packaging bases",
+    "numbers": [
+      "9"
+    ],
+    "stance": "neutral",
+    "stance_target": "Physical mill capacity and geography",
+    "evidence_type": "statistical",
+    "scope_conditions": "Company website snapshot; group includes overseas except Dongguan-specific data",
+    "entities": [
+      "Nine Dragons"
+    ],
+    "time_period": "FY2026/current December2026 snapshot",
+    "region": "China or global group as stated",
+    "confidence": "high",
+    "source_note_id": "company-profile-nine-dragons-paper-holdings-limited"
+  }
+]

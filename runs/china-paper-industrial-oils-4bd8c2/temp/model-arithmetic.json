@@ -1,0 +1,52 @@
+{
+  "unit": "million L/year",
+  "blocks": {
+    "main_pm": [
+      6.705,
+      11.175,
+      35.313
+    ],
+    "calender": [
+      0.09,
+      0.15,
+      0.27
+    ],
+    "hydraulic": [
+      1.2566666666666666,
+      2.223333333333333,
+      4.156666666666666
+    ],
+    "gear": [
+      0.5973333333333333,
+      1.1306666666666667,
+      2.1973333333333334
+    ],
+    "compressor": [
+      0.63,
+      0.945,
+      1.26
+    ],
+    "turbine": [
+      0.602,
+      1.032,
+      1.892
+    ],
+    "pulp_process": [
+      0.075,
+      0.125,
+      0.225
+    ]
+  },
+  "total": [
+    9.956,
+    16.781,
+    45.314
+  ],
+  "kt_at_0_88": [
+    8.76128,
+    14.76728,
+    39.87632
+  ],
+  "inventory_million_L": 64.03,
+  "note": "Independent arithmetic verification of explicitly assumed equipment scenario, not observed market."
+}

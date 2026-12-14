@@ -1,0 +1,169 @@
+{
+    "allocation_rationale":  "40-source ceiling:12 oil renewal,12 measured annual purchases,10 ancillary integration,6 bounded site/regional targeting. Distinct scopes retained. Inference depth remains deep.",
+    "skip_loci":  [
+                      {
+                          "slug":  "national-provincial-output-fight",
+                          "reason":  "CPA/NBS and provincial totals differ in statistical scope. Worth a denominator reconciliation by the sibling analyst, but not a genuine dialectical fight and should not be averaged."
+                      },
+                      {
+                          "slug":  "chenming-shutdown-versus-restart",
+                          "reason":  "2025 shutdown and March 2026 restart are temporally compatible primary evidence. Already established; latest operating throughput may warrant a targeted update but not a standalone disagreement."
+                      },
+                      {
+                          "slug":  "wuzhou-output-above-nameplate",
+                          "reason":  "A segment/date/design-capacity reconciliation within duplicate issuer reports; narrow and unlikely to change national oil demand enough to justify a dedicated depth packet."
+                      },
+                      {
+                          "slug":  "national-exhaustive-physical-mill-census",
+                          "reason":  "CPA producer counts and issuer site lists clearly differ in entity level. A complete census would require broad discovery beyond three to eight sources; retain audited absence and a clearly bounded site roster."
+                      },
+                      {
+                          "slug":  "lubricant-saving-percentages",
+                          "reason":  "Pall filter expenditure, Hy-Pro cleanliness and Nordic Paper fuel savings are already correctly separated from lubricant quantities; re-investigating these percentage claims adds little."
+                      },
+                      {
+                          "slug":  "cpa-nbs-as-competing-truths",
+                          "reason":  "The graph identifies unresolved statistical scope, not genuine opposing claims about an identical population. Reconcile metadata if feasible, but do not manufacture a dialectic or average CPA141.35Mt with NBS164.054Mt."
+                      },
+                      {
+                          "slug":  "chenming-shutdown-versus-restart",
+                          "reason":  "Already resolved temporally by primary 2025 annual and Q1 2026 reports plus the source digest. Remaining current utilization belongs in the bounded regional operating-status audit."
+                      },
+                      {
+                          "slug":  "wuzhou-output-over-nameplate",
+                          "reason":  "A single issuer\u0027s segment/design/time mismatch is important hygiene but too narrow to justify an independent depth investigator; preserve caution against mechanically capping utilization at100%."
+                      },
+                      {
+                          "slug":  "filter-savings-as-oil-demand",
+                          "reason":  "Pall and Hy-Pro cases already clearly distinguish filter life/cost from fresh-oil volume. More similar cases would not close the annual input evidence gap."
+                      }
+                  ],
+    "loci":  [
+                 {
+                     "name":  "capacity-growth-versus-oil-renewal",
+                     "flavor":  "dialectical",
+                     "one_line":  "Under which machine-age, leakage and maintenance assumptions does Chinese capacity growth increase annual fresh-oil demand, and when can longer drain life offset it?",
+                     "rationale":  "Validated graph cluster annual-oil-renewal is a decision tension, not contradictory measurements of one population. t-r-i-b-o-l-o-g-y-l-u-b-r-i-c-at-i-o-n-t-e-c-h-n-o-l-o-g-y reports large-machine wet/dry inventories up to 25000/40000 L, approximately five-year dry-end drains and older-machine top-ups up to 300 L/week. efficient-lubricant documents selected US systems with original fill over 18 years and another with 5% annual top-up; read-our-winning-case-studies-shell-global reports one-to-four-year drain extension. Width establishes plausible extremes but cannot assign their prevalence in China. Investigate OEM and Chinese operating evidence to bound inventory/drain/top-up scenarios and calculate the oil-life improvement required to offset output or asset growth. Keep first fills separate and avoid presenting vendor-selected systems as representative national averages.",
+                     "corpus_evidence":  [
+                                             "t-r-i-b-o-l-o-g-y-l-u-b-r-i-c-at-i-o-n-t-e-c-h-n-o-l-o-g-y",
+                                             "efficient-lubricant",
+                                             "read-our-winning-case-studies-shell-global"
+                                         ],
+                     "opposing_positions":  [
+                                                {
+                                                    "position":  "Large installed reservoirs, periodic drains and leakage create substantial recurrent purchases; additional operating machines can expand demand even without frequent complete changes.",
+                                                    "sources":  [
+                                                                    "t-r-i-b-o-l-o-g-y-l-u-b-r-i-c-at-i-o-n-t-e-c-h-n-o-l-o-g-y"
+                                                                ]
+                                                },
+                                                {
+                                                    "position":  "Synthetic oils, contamination control and condition monitoring can extend drain life dramatically and lower annual oil renewal enough to weaken proportional capacity-to-purchases inference.",
+                                                    "sources":  [
+                                                                    "efficient-lubricant",
+                                                                    "read-our-winning-case-studies-shell-global"
+                                                                ]
+                                                }
+                                            ],
+                     "suggested_starting_urls":  [
+                                                     "https://www.stle.org/images/pdf/STLE_ORG/BOK/OM_OA/Lubrication_Fundamentals/Paper%20Machine%20Oil_Lubricants%20Suitable%20for%20Wet%20and%20Dry%20Systems_tlt%20article_Nov05.pdf",
+                                                     "https://www.shell.com/business-customers/industrial-lubricants-and-specialty-fluids-for-business/sector-expertise/manufacturing/lubricants-for-pulp-and-paper-manufacturing/read-our-winning-case-studies.html"
+                                                 ],
+                     "suggested_searches":  [
+                                                "造纸机 润滑油 年补充量 换油 周期 油箱",
+                                                "Voith Valmet paper machine lubrication reservoir oil consumption drain interval China",
+                                                "造纸厂 透平油 循环油 在线净化 换油周期 用量"
+                                            ],
+                     "importance":  10,
+                     "uncertainty":  9,
+                     "disagreement":  5,
+                     "decision_impact":  10,
+                     "composite_score":  34,
+                     "source_budget":  12
+                 },
+                 {
+                     "name":  "verified-chinese-annual-purchases",
+                     "flavor":  "synthesis",
+                     "one_line":  "Can three to five Chinese papermaking sites supply auditable annual fresh-oil quantities and matching production denominators to anchor segment-specific demand scenarios?",
+                     "rationale":  "2012gy095油品采购招标公告-福建省青山纸业股份有限公司 lists genuine paper-machine, hydraulic and gear oils but its extracted table has packaging volumes rather than annual quantities. 云南汉光 tissue EIA evidence and source-analysis-lee-and-man-2025-capacity-and-geography show why maximum inventory or mixed used-oil/paint waste cannot establish fresh-oil purchases. 宁波禾木纸业包装有限公司 supplies an actual annual quantity but is carton converting and therefore outside the core mill population. Target current procurement award schedules, EIA annual raw-material tables and acceptance reports for real paper mills with output/capacity in the same site boundary. Report audited absence if no valid coefficients emerge, and retain scenario status rather than inventing a China average.",
+                     "corpus_evidence":  [
+                                             "2012gy095油品采购招标公告-福建省青山纸业股份有限公司",
+                                             "source-analysis-lee-and-man-2025-capacity-and-geography",
+                                             "宁波禾木纸业包装有限公司"
+                                         ],
+                     "suggested_starting_urls":  [
+                                                     "https://www.qingshanpaper.com/news/4191.html",
+                                                     "https://www.qingshanpaper.com/about.html"
+                                                 ],
+                     "suggested_searches":  [
+                                                "造纸 润滑油 年用量 吨 环境影响报告书",
+                                                "造纸厂 2025 2026 润滑油 年度采购 数量",
+                                                "生活用纸 液压油 齿轮油 t/a 原辅材料",
+                                                "青山纸业 油品 采购 数量 2025 2026"
+                                            ],
+                     "importance":  10,
+                     "uncertainty":  10,
+                     "disagreement":  3,
+                     "decision_impact":  10,
+                     "composite_score":  33,
+                     "source_budget":  12
+                 },
+                 {
+                     "name":  "whole-mill-oil-balance-and-integration",
+                     "flavor":  "synthesis",
+                     "one_line":  "How much annual hydraulic, gear, compressor and turbine oil must be added beyond paper-machine circulation for integrated pulp/CHP mills versus purchased-pulp or recycled-paper mills?",
+                     "rationale":  "shanying-international-2 identifies 120 MW cogeneration, 30 MW solid-waste generation and wastewater facilities at Huazhong; source-analysis-nine-dragons-fy2026-esg verifies captive power and recovery operations. 2025sb237-备料分厂3液压翻板机安全技术提升改造招标文件-福建省青山纸业股份有限公司 confirms woodyard hydraulics, while 2012gy095油品采购招标公告-福建省青山纸业股份有限公司 lists multiple oil families but loses quantity columns. Thus a circulation-only estimate misses equipment, whereas a single blanket uplift lacks evidence. Seek 3–8 procurement/EIA/OEM sources with fresh annual input or equipment inventories for contrasting archetypes. Waste oil and maximum storage must remain independent checks, not consumption proxies. Bound the incremental pulping demand without adding pulp tonnes to paper tonnes as equivalent finished output.",
+                     "corpus_evidence":  [
+                                             "shanying-international-2",
+                                             "source-analysis-nine-dragons-fy2026-esg",
+                                             "2025sb237-备料分厂3液压翻板机安全技术提升改造招标文件-福建省青山纸业股份有限公司",
+                                             "2012gy095油品采购招标公告-福建省青山纸业股份有限公司",
+                                             "source-analysis-lee-and-man-2025-capacity-and-geography"
+                                         ],
+                     "suggested_starting_urls":  [
+                                                     "https://www.qingshanpaper.com/news/4191.html",
+                                                     "https://www.qingshanpaper.com/news/13372.html",
+                                                     "https://www.shanyingintl.com/en/BaseIntroduction/index.aspx"
+                                                 ],
+                     "suggested_searches":  [
+                                                "制浆造纸 热电 润滑油 年用量 液压油 齿轮油 环评",
+                                                "青山纸业 油品采购 数量 2025 2026",
+                                                "造纸厂 汽轮机 油箱 容积 压缩机 润滑油 年耗量"
+                                            ],
+                     "importance":  10,
+                     "uncertainty":  9,
+                     "disagreement":  3,
+                     "decision_impact":  9,
+                     "composite_score":  31,
+                     "source_budget":  10
+                 },
+                 {
+                     "name":  "physical-mill-denominator-and-concentration",
+                     "flavor":  "synthesis",
+                     "one_line":  "Can a defensible physical-site lower bound and coverage share be built for leading mainland producers, and what national count uncertainty remains after excluding converters and legal-entity duplicates?",
+                     "rationale":  "中国造纸工业2025-年度报告 gives about 2600 producing enterprises without a physical-site census. 2025年福建省造纸行业产销运行概况-纸业观察网-资讯中心 divides 535 firms into 2 pulp, 116 papermaking and 417 products firms. shanying-international separates eight global mills from 61 packaging plants; dongguan-base-nine-dragons-paper-holdings-limited places 16 machines on one base. These are compatible definitions, so the graph\u0027s counts-and-perimeter cluster is a denominator problem rather than an adversarial factual disagreement. A bounded audit of 3–8 primary rosters/permit sources for major groups can yield a useful account universe and output coverage without claiming a national census. Match street/site, ownership, activity, operating status and year; preserve multi-site companies and co-located legal entities distinctly. Regional process-adjusted commercial targeting from analyst b fourth locus is merged here: use CPA consistent shares and bound integration adjustments; no exhaustive national census claim.",
+                     "corpus_evidence":  [
+                                             "中国造纸工业2025-年度报告",
+                                             "2025年福建省造纸行业产销运行概况-纸业观察网-资讯中心",
+                                             "shanying-international",
+                                             "dongguan-base-nine-dragons-paper-holdings-limited",
+                                             "source-analysis-chenming-fy2025-operations-and-restart"
+                                         ],
+                     "suggested_starting_urls":  [
+                                                     "https://www.ndpaper.com/en/about/profile.php",
+                                                     "https://www.ndpaper.com/en/business/dongguanbase.php",
+                                                     "https://paper.com.cn/news/daynews/2026/260325091820185593.htm"
+                                                 ],
+                     "suggested_searches":  [
+                                                "全国 排污许可证 造纸 制浆 企业 生产地址 名录",
+                                                "2025 中国造纸 企业 生产基地 名单 产量",
+                                                "金红叶 生产基地 原纸 工厂 加工厂 2025"
+                                            ],
+                     "importance":  9,
+                     "uncertainty":  7,
+                     "disagreement":  3,
+                     "decision_impact":  8,
+                     "composite_score":  27,
+                     "source_budget":  6
+                 }
+             ]
+}

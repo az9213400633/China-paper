@@ -1,0 +1,50 @@
+[
+  {
+    "claim": "A European machine has12m3 circulating-oil inventory, not annual use.",
+    "stance": "neutral",
+    "stance_target": "Annual oil demand must distinguish inventory, service interval, leakage, filters, grease and fuel",
+    "evidence_type": "anecdotal",
+    "scope_conditions": "Manufacturer-specific examples or laboratory data, not China-wide annual intensity",
+    "quoted_support": "Main lubricating oil reservoir (12 m3)",
+    "numbers": [],
+    "entities": [
+      "c-a-s-e-s-t-u-d-y"
+    ],
+    "time_period": "source-specific",
+    "region": "global/not China-specific",
+    "confidence": "medium",
+    "source_note_id": "c-a-s-e-s-t-u-d-y"
+  },
+  {
+    "claim": "• Fluid: ISOVG 220",
+    "stance": "neutral",
+    "stance_target": "Annual oil demand must distinguish inventory, service interval, leakage, filters, grease and fuel",
+    "evidence_type": "anecdotal",
+    "scope_conditions": "Manufacturer-specific examples or laboratory data, not China-wide annual intensity",
+    "quoted_support": "• Fluid: ISOVG 220",
+    "numbers": [],
+    "entities": [
+      "c-a-s-e-s-t-u-d-y"
+    ],
+    "time_period": "source-specific",
+    "region": "global/not China-specific",
+    "confidence": "medium",
+    "source_note_id": "c-a-s-e-s-t-u-d-y"
+  },
+  {
+    "claim": "• Flowrate: 550 Lpm",
+    "stance": "neutral",
+    "stance_target": "Annual oil demand must distinguish inventory, service interval, leakage, filters, grease and fuel",
+    "evidence_type": "anecdotal",
+    "scope_conditions": "Manufacturer-specific examples or laboratory data, not China-wide annual intensity",
+    "quoted_support": "• Flowrate: 550 Lpm",
+    "numbers": [],
+    "entities": [
+      "c-a-s-e-s-t-u-d-y"
+    ],
+    "time_period": "source-specific",
+    "region": "global/not China-specific",
+    "confidence": "medium",
+    "source_note_id": "c-a-s-e-s-t-u-d-y"
+  }
+]

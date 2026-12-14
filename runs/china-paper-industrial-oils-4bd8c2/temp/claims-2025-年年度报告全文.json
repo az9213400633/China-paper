@@ -1,0 +1,57 @@
+[
+  {
+    "claim": "Sun paper output8.14Mt versus7.57Mt2024",
+    "quoted_support": "生产量 \n万吨 \n814\n757\n7.53%",
+    "numbers": [
+      "814万吨",
+      "757万吨",
+      "7.53%"
+    ],
+    "stance": "neutral",
+    "stance_target": "Distinguish group and mill demand",
+    "evidence_type": "statistical",
+    "scope_conditions": "Listed company consolidatedFY2025 incl overseas; pulp table excludes internal use",
+    "entities": [
+      "Sun Paper"
+    ],
+    "time_period": "2025",
+    "region": "China plus Laos",
+    "confidence": "high",
+    "source_note_id": "2025-年年度报告全文"
+  },
+  {
+    "claim": "Sun reported pulp production excludes internal use",
+    "quoted_support": "浆产销量均不含内部消耗使用。",
+    "numbers": [],
+    "stance": "neutral",
+    "stance_target": "Distinguish group and mill demand",
+    "evidence_type": "statistical",
+    "scope_conditions": "Listed company consolidatedFY2025 incl overseas; pulp table excludes internal use",
+    "entities": [
+      "Sun Paper"
+    ],
+    "time_period": "2025",
+    "region": "China plus Laos",
+    "confidence": "high",
+    "source_note_id": "2025-年年度报告全文"
+  },
+  {
+    "claim": "Sun added8 paper machines and3 pulp lines in2025",
+    "quoted_support": "等共计8 台纸\n机、3 条浆线顺利投产",
+    "numbers": [
+      "8",
+      "3"
+    ],
+    "stance": "neutral",
+    "stance_target": "Distinguish group and mill demand",
+    "evidence_type": "statistical",
+    "scope_conditions": "Listed company consolidatedFY2025 incl overseas; pulp table excludes internal use",
+    "entities": [
+      "Sun Paper"
+    ],
+    "time_period": "2025",
+    "region": "China plus Laos",
+    "confidence": "high",
+    "source_note_id": "2025-年年度报告全文"
+  }
+]

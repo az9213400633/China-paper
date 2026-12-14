@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "data": {
+    "sync": {
+      "added": 0,
+      "updated": 109,
+      "deleted": 0,
+      "errors": 0
+    },
+    "stubs": 0,
+    "enriched": 0,
+    "promoted": 99,
+    "indexes": 22,
+    "centrality_ranked": 131,
+    "agent_docs": [
+      "CLAUDE.md (created)"
+    ],
+    "health": {
+      "total_notes": 109,
+      "broken_links": 0,
+      "orphans": 0
+    }
+  },
+  "vault": "C:\\Users\\Alexander Zalipaev\\ai-research",
+  "timestamp": "2026-12-05T05:52:03.608112+00:00"
+}

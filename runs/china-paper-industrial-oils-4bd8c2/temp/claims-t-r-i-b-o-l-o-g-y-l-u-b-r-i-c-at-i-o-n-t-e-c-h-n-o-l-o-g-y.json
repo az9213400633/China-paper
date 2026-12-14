@@ -1,0 +1,66 @@
+[
+  {
+    "claim": "Historical machine engineering provides explicit inventory and renewal anchors.",
+    "stance": "neutral",
+    "stance_target": "Annual oil demand must distinguish inventory, service interval, leakage, filters, grease and fuel",
+    "evidence_type": "expert-opinion",
+    "scope_conditions": "2005 historical OEM engineering examples, not China average",
+    "quoted_support": "For a large\nmachine, the wet end requires\nup to 25,000 liters of lubricant,\nand the dry end requires up to\n40,000 liters (as the dry end is bigger).",
+    "numbers": [],
+    "entities": [
+      "t-r-i-b-o-l-o-g-y-l-u-b-r-i-c-at-i-o-n-t-e-c-h-n-o-l-o-g-y"
+    ],
+    "time_period": "2005",
+    "region": "global/not China-specific",
+    "confidence": "medium",
+    "source_note_id": "t-r-i-b-o-l-o-g-y-l-u-b-r-i-c-at-i-o-n-t-e-c-h-n-o-l-o-g-y"
+  },
+  {
+    "claim": "Typical oil change intervals are five years for the dry end and even longer for the wet end, which tends to operate at lower tem- peratures.",
+    "stance": "neutral",
+    "stance_target": "Annual oil demand must distinguish inventory, service interval, leakage, filters, grease and fuel",
+    "evidence_type": "expert-opinion",
+    "scope_conditions": "2005 historical OEM engineering examples, not China average",
+    "quoted_support": "Typical oil change intervals are five years\nfor the dry end and even longer for the wet\nend, which tends to operate at lower tem-\nperatures.",
+    "numbers": [],
+    "entities": [
+      "t-r-i-b-o-l-o-g-y-l-u-b-r-i-c-at-i-o-n-t-e-c-h-n-o-l-o-g-y"
+    ],
+    "time_period": "2005",
+    "region": "global/not China-specific",
+    "confidence": "medium",
+    "source_note_id": "t-r-i-b-o-l-o-g-y-l-u-b-r-i-c-at-i-o-n-t-e-c-h-n-o-l-o-g-y"
+  },
+  {
+    "claim": "Oil life is typically five years. However, with older machines, topping off can be as much as 300 liters per week to replace fluid which has leaked.",
+    "stance": "neutral",
+    "stance_target": "Annual oil demand must distinguish inventory, service interval, leakage, filters, grease and fuel",
+    "evidence_type": "expert-opinion",
+    "scope_conditions": "2005 historical OEM engineering examples, not China average",
+    "quoted_support": "Oil life is typically\nfive years. However, with older\nmachines, topping off can be\nas much as 300 liters per week\nto replace fluid which has\nleaked.",
+    "numbers": [],
+    "entities": [
+      "t-r-i-b-o-l-o-g-y-l-u-b-r-i-c-at-i-o-n-t-e-c-h-n-o-l-o-g-y"
+    ],
+    "time_period": "2005",
+    "region": "global/not China-specific",
+    "confidence": "medium",
+    "source_note_id": "t-r-i-b-o-l-o-g-y-l-u-b-r-i-c-at-i-o-n-t-e-c-h-n-o-l-o-g-y"
+  },
+  {
+    "claim": "There are over 500 lubrication points in a paper machine that require oil feed and flow meters.",
+    "stance": "neutral",
+    "stance_target": "Annual oil demand must distinguish inventory, service interval, leakage, filters, grease and fuel",
+    "evidence_type": "expert-opinion",
+    "scope_conditions": "2005 historical OEM engineering examples, not China average",
+    "quoted_support": "There are over 500 lubrication\npoints in a paper machine that\nrequire oil feed and flow meters.",
+    "numbers": [],
+    "entities": [
+      "t-r-i-b-o-l-o-g-y-l-u-b-r-i-c-at-i-o-n-t-e-c-h-n-o-l-o-g-y"
+    ],
+    "time_period": "2005",
+    "region": "global/not China-specific",
+    "confidence": "medium",
+    "source_note_id": "t-r-i-b-o-l-o-g-y-l-u-b-r-i-c-at-i-o-n-t-e-c-h-n-o-l-o-g-y"
+  }
+]

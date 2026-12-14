@@ -1,0 +1,49 @@
+[
+  {
+    "claim": "Xianhe planned project includes 800kt/year pulp and 1200kt/year paper materials",
+    "quoted_support": "建设年产80 万吨竹浆和120 万吨高性能纸基新材料",
+    "numbers": [
+      "800000t/a",
+      "1200000t/a"
+    ],
+    "stance": "neutral",
+    "stance_target": "Capacity scope and operating status",
+    "evidence_type": "statistical",
+    "scope_conditions": "Dates, issuer scopes and project phases apply; converting excluded",
+    "entities": [],
+    "time_period": "as dated in source",
+    "region": "China except Coface global",
+    "confidence": "medium",
+    "source_note_id": "2025-年第二次临时股东大会"
+  },
+  {
+    "claim": "Phase1three years after formal groundbreaking",
+    "quoted_support": "正式动工之日起计三年内实现一期\n投产",
+    "numbers": [
+      "3years"
+    ],
+    "stance": "neutral",
+    "stance_target": "Capacity scope and operating status",
+    "evidence_type": "statistical",
+    "scope_conditions": "Dates, issuer scopes and project phases apply; converting excluded",
+    "entities": [],
+    "time_period": "as dated in source",
+    "region": "China except Coface global",
+    "confidence": "medium",
+    "source_note_id": "2025-年第二次临时股东大会"
+  },
+  {
+    "claim": "Phase2 conditional and may not proceed",
+    "quoted_support": "二期项目可能\n存在顺延、变更、中止或终止的风险",
+    "numbers": [],
+    "stance": "neutral",
+    "stance_target": "Capacity scope and operating status",
+    "evidence_type": "statistical",
+    "scope_conditions": "Dates, issuer scopes and project phases apply; converting excluded",
+    "entities": [],
+    "time_period": "as dated in source",
+    "region": "China except Coface global",
+    "confidence": "medium",
+    "source_note_id": "2025-年第二次临时股东大会"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "claim": "此次检查重点聚焦纸机干燥部的设备安全防护、消防设施配置、液压站、润滑系统等，同时对注油班的润滑作业台账进行了详细检查。",
+    "stance": "neutral",
+    "stance_target": "Integrated mill boundary and lubricant system mapping",
+    "evidence_type": "empirical",
+    "scope_conditions": "Qingshan site-specific; no annual consumption quantity",
+    "quoted_support": "此次检查重点聚焦纸机干燥部的设备安全防护、消防设施配置、液压站、润滑系统等，同时对注油班的润滑作业台账进行了详细检查。",
+    "numbers": [],
+    "entities": [
+      "Qingshan Paper"
+    ],
+    "time_period": "2025",
+    "region": "Sanming Fujian China",
+    "confidence": "high",
+    "source_note_id": "青山纸业开展822安全日系列活动-福建省青山纸业股份有限公司"
+  }
+]

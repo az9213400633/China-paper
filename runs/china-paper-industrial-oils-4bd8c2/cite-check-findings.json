@@ -1,0 +1,22 @@
+[
+    {
+        "pair_index":  39,
+        "verdict":  "partially-supported",
+        "severity":  "major",
+        "sentence":  "Упаковка дает расчетные **90,15 млн т, или 63,78%**, и является первым сегментом для объемного охвата. Однако ее доля в маслах неизвестна. Тоннаж меняется с грамматурой — массой квадратного метра бумаги, — тогда как количество подшипников и резервуаров может оставаться прежним [[中国造纸工业2025-年度报告]].",
+        "cited_note_id":  "中国造纸工业2025-年度报告",
+        "correct_note_id":  null,
+        "evidence":  "CPA table supplies the packaging component outputs supporting 90.15 Mt and 63.78%, but contains no discussion of grammage, bearings, reservoirs or their relationship to lubricant demand.",
+        "suggested_fix":  "Move the CPA citation immediately after the calculated packaging output/share, and label the subsequent equipment/grammage observation explicitly as an analytical explanation or supply a technical source."
+    },
+    {
+        "pair_index":  42,
+        "verdict":  "wrong-source",
+        "severity":  "critical",
+        "sentence":  "Wuzhou сочетает пищевую упаковочную, переводную, электроизоляционную бумагу и другие специальные продукты [[仙鹤股份603733_公司公告_仙鹤股份2025年年度报告新浪财经_新浪网]] [[五洲特种纸业集团股份有限公司2025-年年度报告]].",
+        "cited_note_id":  "仙鹤股份603733_公司公告_仙鹤股份2025年年度报告新浪财经_新浪网",
+        "correct_note_id":  "五洲特种纸业集团股份有限公司2025-年年度报告",
+        "evidence":  "The cited Xianhe annual report describes Xianhe products; Wuzhou\u0027s own report explicitly describes food packaging, digital transfer paper and electrolytic capacitor paper with insulation properties.",
+        "suggested_fix":  "Delete the Xianhe citation from this Wuzhou sentence and retain the already present Wuzhou annual-report citation."
+    }
+]

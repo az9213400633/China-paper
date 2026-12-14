@@ -1,0 +1,30 @@
+{
+    "must_read_note_ids":  [
+                               "interim-report-capacity-growth-versus-oil-renewal",
+                               "interim-report-verified-chinese-annual-purchases",
+                               "interim-report-whole-mill-oil-balance-and-integration",
+                               "interim-report-physical-mill-denominator-and-concentration",
+                               "source-analysis-sun-paper-fy2025",
+                               "source-analysis-lee-and-man-2025-capacity-and-geography",
+                               "source-analysis-nine-dragons-fy2026-esg",
+                               "source-analysis-wuzhou-paper-fy2025",
+                               "source-analysis-chenming-fy2025-operations-and-restart",
+                               "source-analysis-xianhe-fy2025-capacity-and-geography",
+                               "中国造纸工业2025-年度报告",
+                               "2025-年广东省造纸行业运行情况",
+                               "2025年福建省造纸行业产销运行概况-纸业观察网-资讯中心",
+                               "浙江省造纸行业2024年运行报告-纸业观察网-资讯中心",
+                               "河南纸业2024年运行概况及2025年发展展望-纸业观察网-资讯中心",
+                               "2024年广西造纸工业运行情况-纸业观察网-资讯中心",
+                               "company-profile-nine-dragons-paper-holdings-limited",
+                               "dongguan-base-nine-dragons-paper-holdings-limited",
+                               "湖北基地-玖龙纸业控股有限公司",
+                               "about-us-app中国",
+                               "pulp-business-unit-largest-pulp-mill-in-china-app-china",
+                               "industrial-paper-cartons-paper-cups-paper-trays-app-china",
+                               "tissue-business-unit-virgin-wood-pulp-base-paper-app-china",
+                               "山东公司-亚太森博",
+                               "shanying-international-2"
+                           ],
+    "analytical_angle":  "Breadth-optimized: cover all five user asks with concrete segment/province/site tables and dated capacities; distinguish companies, geographic bases, physical mills and machines. Develop a conditional full-industrial-oil potential estimate with every unknown scaling assumption exposed."
+}

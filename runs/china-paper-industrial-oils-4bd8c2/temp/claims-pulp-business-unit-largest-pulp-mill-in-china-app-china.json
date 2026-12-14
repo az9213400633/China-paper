@@ -1,0 +1,58 @@
+[
+  {
+    "claim": "Jinhai is located in Yangpu Hainan.",
+    "stance": "neutral",
+    "stance_target": "China mill capacity geography and operational lubricant demand",
+    "evidence_type": "statistical",
+    "scope_conditions": "Undated corporate page; not audited current production",
+    "quoted_support": "Hainan Jinhai Pulp & Paper Co., Ltd. is located in the Yangpu Economic Development Zone in Hainan and built by APP China with a total investment of RMB 23.9 billion., covering an area of 533 hectares.",
+    "numbers": [
+      "533 hectares"
+    ],
+    "entities": [
+      "Hainan Jinhai"
+    ],
+    "time_period": "undated",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "pulp-business-unit-largest-pulp-mill-in-china-app-china"
+  },
+  {
+    "claim": "APP profile claims Jinhai annual pulp and paper output at 1.8 and 1.6 Mt.",
+    "stance": "neutral",
+    "stance_target": "China mill capacity geography and operational lubricant demand",
+    "evidence_type": "statistical",
+    "scope_conditions": "Undated corporate page; not audited current production",
+    "quoted_support": "The company has an annual output of 1.8 million tons of chemically bleached eucalyptus sulphate pulp and an annual output of 1.6 million tons of paper.",
+    "numbers": [
+      "1.8 million tons",
+      "1.6 million tons"
+    ],
+    "entities": [
+      "Hainan Jinhai"
+    ],
+    "time_period": "undated",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "pulp-business-unit-largest-pulp-mill-in-china-app-china"
+  },
+  {
+    "claim": "Jingui current scale is stated as 0.75 Mt pulp and 1 Mt paper.",
+    "stance": "neutral",
+    "stance_target": "China mill capacity geography and operational lubricant demand",
+    "evidence_type": "statistical",
+    "scope_conditions": "Undated corporate page; not audited current production",
+    "quoted_support": "RMB 11.7 billion was invested in the first-phase project, which has a current production scale of 750,000 tons of pulp and 1 million tons of paper.",
+    "numbers": [
+      "750,000 tons",
+      "1 million tons"
+    ],
+    "entities": [
+      "Guangxi Jingui"
+    ],
+    "time_period": "undated",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "pulp-business-unit-largest-pulp-mill-in-china-app-china"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "claim": "Chongqing project pulp0.7pluspaper1Mt",
+    "quoted_support": "Phase I will build a 700,000-ton green pulping production line",
+    "numbers": [
+      "0.7Mt"
+    ],
+    "stance": "neutral",
+    "stance_target": "Capacity scope and operating status",
+    "evidence_type": "statistical",
+    "scope_conditions": "Dates, issuer scopes and project phases apply; converting excluded",
+    "entities": [],
+    "time_period": "as dated in source",
+    "region": "China except Coface global",
+    "confidence": "medium",
+    "source_note_id": "overcapacity-five-new-mega-projects-added-to-chinas-paper-industry-in-2025-china"
+  },
+  {
+    "claim": "Sichuan Xianhe planned0.8pulp1.2paper",
+    "quoted_support": "800,000 tons of bamboo pulp and 1.2 million tons of high-performance paper-based new materials annually",
+    "numbers": [
+      "0.8Mt",
+      "1.2Mt"
+    ],
+    "stance": "neutral",
+    "stance_target": "Capacity scope and operating status",
+    "evidence_type": "statistical",
+    "scope_conditions": "Dates, issuer scopes and project phases apply; converting excluded",
+    "entities": [],
+    "time_period": "as dated in source",
+    "region": "China except Coface global",
+    "confidence": "medium",
+    "source_note_id": "overcapacity-five-new-mega-projects-added-to-chinas-paper-industry-in-2025-china"
+  },
+  {
+    "claim": "ZhihuGuigang planned rather than current",
+    "quoted_support": "Phase I will include production lines for 330,000 tons of bleached chemical pulp and 300,000 tons of household paper",
+    "numbers": [
+      "0.33Mt",
+      "0.3Mt"
+    ],
+    "stance": "neutral",
+    "stance_target": "Capacity scope and operating status",
+    "evidence_type": "statistical",
+    "scope_conditions": "Dates, issuer scopes and project phases apply; converting excluded",
+    "entities": [],
+    "time_period": "as dated in source",
+    "region": "China except Coface global",
+    "confidence": "medium",
+    "source_note_id": "overcapacity-five-new-mega-projects-added-to-chinas-paper-industry-in-2025-china"
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "ok": true,
+  "data": {
+    "items": [
+      {
+        "id": 5,
+        "url": "https://www.voith.com/corp-en/papermaking/filmlube.html",
+        "reason": "bot_block",
+        "requested_by": "fetch-gate",
+        "suggested_by": null,
+        "utility_score": 16.0,
+        "vault_tag": "china-paper-industrial-oils-4bd8c2",
+        "status": "queued",
+        "attempts": 0,
+        "note_id": null,
+        "claimed_by": null,
+        "detail": "Bot detection page: FilmLube | Voith",
+        "created_at": "2026-12-04T13:30:12.801246+00:00",
+        "updated_at": "2026-12-04T13:30:12.801246+00:00"
+      },
+      {
+        "id": 1,
+        "url": "https://www.valmet.com/insights/articles/tissue/Upgrade-at-Lee-and-Man/",
+        "reason": "bot_block",
+        "requested_by": "fetch-gate",
+        "suggested_by": null,
+        "utility_score": 11.0,
+        "vault_tag": "china-paper-industrial-oils-4bd8c2",
+        "status": "queued",
+        "attempts": 0,
+        "note_id": null,
+        "claimed_by": null,
+        "detail": "Bot detection page: Just a moment...",
+        "created_at": "2026-12-04T13:07:11.166571+00:00",
+        "updated_at": "2026-12-04T13:07:11.166571+00:00"
+      },
+      {
+        "id": 2,
+        "url": "https://financialfilings.com/filings/lee-man-paper-manufacturing-limited/annual-report/2026/33019808/",
+        "reason": "bot_block",
+        "requested_by": "fetch-gate",
+        "suggested_by": null,
+        "utility_score": 11.0,
+        "vault_tag": "china-paper-industrial-oils-4bd8c2",
+        "status": "queued",
+        "attempts": 0,
+        "note_id": null,
+        "claimed_by": null,
+        "detail": "Bot detection page: Just a moment...",
+        "created_at": "2026-12-04T13:07:56.738016+00:00",
+        "updated_at": "2026-12-04T13:07:56.738016+00:00"
+      },
+      {
+        "id": 3,
+        "url": "https://financialfilings.com/filings/shanying-international-holdings-co-ltd/annual-report/2026/41170496/",
+        "reason": "bot_block",
+        "requested_by": "fetch-gate",
+        "suggested_by": null,
+        "utility_score": 11.0,
+        "vault_tag": "china-paper-industrial-oils-4bd8c2",
+        "status": "queued",
+        "attempts": 0,
+        "note_id": null,
+        "claimed_by": null,
+        "detail": "Bot detection page: Just a moment...",
+        "created_at": "2026-12-04T13:11:06.165690+00:00",
+        "updated_at": "2026-12-04T13:11:06.165690+00:00"
+      },
+      {
+        "id": 6,
+        "url": "https://www.fastmarkets.com/insights/wood-pulp-swing-lines-china/",
+        "reason": "bot_block",
+        "requested_by": "fetch-gate",
+        "suggested_by": null,
+        "utility_score": 11.0,
+        "vault_tag": "china-paper-industrial-oils-4bd8c2",
+        "status": "queued",
+        "attempts": 0,
+        "note_id": null,
+        "claimed_by": null,
+        "detail": "Bot detection page: Unraveling the dynamics of wood pulp swing lines in China - Fastmarkets",
+        "created_at": "2026-12-04T13:30:34.369015+00:00",
+        "updated_at": "2026-12-04T13:30:34.369015+00:00"
+      },
+      {
+        "id": 4,
+        "url": "https://www.storaenso.com/en/newsroom/news/2026/6/beihai-mill-10-years",
+        "reason": "bot_block",
+        "requested_by": "fetch-gate",
+        "suggested_by": "2024年广西造纸工业运行情况-纸业观察网-资讯中心",
+        "utility_score": null,
+        "vault_tag": "china-paper-industrial-oils-4bd8c2",
+        "status": "queued",
+        "attempts": 0,
+        "note_id": null,
+        "claimed_by": null,
+        "detail": "Bot detection page: Just a moment...",
+        "created_at": "2026-12-04T13:21:02.817202+00:00",
+        "updated_at": "2026-12-04T13:21:02.817202+00:00"
+      }
+    ],
+    "stats": {
+      "queued": 6,
+      "in_progress": 0,
+      "fetched": 0,
+      "needs_human": 0,
+      "abandoned": 0
+    }
+  },
+  "count": 6,
+  "vault": "C:\\Users\\Alexander Zalipaev\\ai-research",
+  "timestamp": "2026-12-04T16:55:34.640258+00:00"
+}

@@ -1,0 +1,136 @@
+{
+  "manifest_version": 1,
+  "vault_tag": "china-paper-industrial-oils-4bd8c2",
+  "profile": "full",
+  "profile_steps": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+  ],
+  "status": "done",
+  "started_at": "2026-12-04T12:57:34.735110+00:00",
+  "updated_at": "2026-12-05T05:50:42.360369+00:00",
+  "budget_usd": null,
+  "max_sources": null,
+  "max_notes": null,
+  "counts_force_cleared": 0,
+  "counts_clear_baselines": {},
+  "blocked_on": null,
+  "steps": {
+    "1": {
+      "status": "done",
+      "started_at": "2026-12-04T12:58:08.907851+00:00",
+      "finished_at": "2026-12-04T12:58:14.788265+00:00"
+    },
+    "2": {
+      "status": "done",
+      "started_at": "2026-12-04T12:59:24.052328+00:00",
+      "finished_at": "2026-12-04T16:59:47.926393+00:00"
+    },
+    "3": {
+      "status": "done",
+      "started_at": "2026-12-04T16:59:59.239854+00:00",
+      "finished_at": "2026-12-04T17:01:20.683173+00:00"
+    },
+    "4": {
+      "status": "done",
+      "started_at": "2026-12-04T17:01:32.799867+00:00",
+      "finished_at": "2026-12-04T17:05:41.167164+00:00"
+    },
+    "5": {
+      "status": "done",
+      "started_at": "2026-12-04T17:05:48.603475+00:00",
+      "finished_at": "2026-12-04T17:38:40.427670+00:00"
+    },
+    "6": {
+      "status": "done",
+      "started_at": "2026-12-04T17:39:12.960599+00:00",
+      "finished_at": "2026-12-04T17:39:17.041141+00:00"
+    },
+    "7": {
+      "status": "done",
+      "started_at": "2026-12-04T17:39:29.992170+00:00",
+      "finished_at": "2026-12-04T17:41:15.581891+00:00"
+    },
+    "8": {
+      "status": "done",
+      "started_at": "2026-12-04T17:41:23.941567+00:00",
+      "finished_at": "2026-12-04T18:51:35.270841+00:00"
+    },
+    "9": {
+      "status": "done",
+      "started_at": "2026-12-04T18:52:01.127139+00:00",
+      "finished_at": "2026-12-04T18:52:44.326481+00:00"
+    },
+    "10": {
+      "status": "done",
+      "started_at": "2026-12-04T18:54:03.868143+00:00",
+      "finished_at": "2026-12-04T22:33:55.964325+00:00"
+    },
+    "11": {
+      "status": "done",
+      "started_at": "2026-12-04T22:35:34.964275+00:00",
+      "finished_at": "2026-12-04T22:43:49.140060+00:00"
+    },
+    "12": {
+      "status": "done",
+      "started_at": "2026-12-04T22:43:50.193410+00:00",
+      "finished_at": "2026-12-04T22:49:19.762437+00:00"
+    },
+    "13": {
+      "status": "done",
+      "started_at": "2026-12-04T22:49:30.217996+00:00",
+      "finished_at": "2026-12-04T22:50:21.978289+00:00"
+    },
+    "14": {
+      "status": "done",
+      "started_at": "2026-12-04T22:50:23.043319+00:00",
+      "finished_at": "2026-12-04T22:56:04.777382+00:00"
+    },
+    "14.5": {
+      "status": "done",
+      "started_at": "2026-12-04T22:56:14.211381+00:00",
+      "finished_at": "2026-12-05T05:44:56.725037+00:00"
+    },
+    "15": {
+      "status": "done",
+      "started_at": "2026-12-05T05:45:14.571782+00:00",
+      "finished_at": "2026-12-05T05:48:13.183995+00:00"
+    },
+    "16": {
+      "status": "done",
+      "started_at": "2026-12-05T05:48:21.630201+00:00",
+      "finished_at": "2026-12-05T05:50:39.415226+00:00"
+    }
+  },
+  "chapters": {},
+  "spend": {
+    "estimated_usd": 0.0,
+    "sources_fetched": 98,
+    "notes_written": 108,
+    "agents_spawned": 0
+  },
+  "levers": {
+    "register": "analyze",
+    "inference_depth": "deep",
+    "domain_notes": "Prefer China Paper Association annual reports, NBS statistics, provincial disclosures, company filings and OEM lubrication documentation in Chinese and English. Separate installed capacity from output and company counts from physical mills. Demand intensity must have sourced evidence or be explicitly scenario assumptions; dates and geographical boundaries must be stated."
+  },
+  "verify": {
+    "passed": true,
+    "at": "2026-12-05T05:50:42.342197+00:00",
+    "failed_checks": []
+  }
+}

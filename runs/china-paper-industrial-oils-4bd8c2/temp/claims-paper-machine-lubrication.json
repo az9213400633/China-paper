@@ -1,0 +1,34 @@
+[
+  {
+    "claim": "Dry-end filtration trial improves cleanliness and filter life.",
+    "stance": "neutral",
+    "stance_target": "Annual oil demand must distinguish inventory, service interval, leakage, filters, grease and fuel",
+    "evidence_type": "anecdotal",
+    "scope_conditions": "Manufacturer-specific examples or laboratory data, not China-wide annual intensity",
+    "quoted_support": "The original element had a clean element DP of\n10 psid and lasted approximately 41 days.",
+    "numbers": [],
+    "entities": [
+      "paper-machine-lubrication"
+    ],
+    "time_period": "source-specific",
+    "region": "global/not China-specific",
+    "confidence": "medium",
+    "source_note_id": "paper-machine-lubrication"
+  },
+  {
+    "claim": "The Donaldson Hy-Pro elements have been lasting 60~65 days under normal operating conditions.",
+    "stance": "neutral",
+    "stance_target": "Annual oil demand must distinguish inventory, service interval, leakage, filters, grease and fuel",
+    "evidence_type": "anecdotal",
+    "scope_conditions": "Manufacturer-specific examples or laboratory data, not China-wide annual intensity",
+    "quoted_support": "The Donaldson Hy-Pro elements\nhave been lasting 60~65 days under normal\noperating conditions.",
+    "numbers": [],
+    "entities": [
+      "paper-machine-lubrication"
+    ],
+    "time_period": "source-specific",
+    "region": "global/not China-specific",
+    "confidence": "medium",
+    "source_note_id": "paper-machine-lubrication"
+  }
+]

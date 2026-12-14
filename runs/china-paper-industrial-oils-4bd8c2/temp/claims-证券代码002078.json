@@ -1,0 +1,50 @@
+[
+  {
+    "claim": "Sun combined pulp/paper capacity exceeds14Mt, including Laos",
+    "quoted_support": "截至2025 年底，太阳纸业浆纸总产能已超1400 万吨",
+    "numbers": [
+      "1400万吨"
+    ],
+    "source_note_id": "证券代码002078",
+    "stance": "neutral",
+    "stance_target": "Group boundaries matter",
+    "evidence_type": "statistical",
+    "scope_conditions": "Issuer disclosure; group scopes include overseas assets",
+    "entities": [],
+    "time_period": "2025",
+    "region": "China plus overseas",
+    "confidence": "high"
+  },
+  {
+    "claim": "Sun packaging paper capacity4.4Mt",
+    "quoted_support": "截至\n2025 年底，公司包装用纸产能已达440 万吨",
+    "numbers": [
+      "440万吨"
+    ],
+    "source_note_id": "证券代码002078",
+    "stance": "neutral",
+    "stance_target": "Group boundaries matter",
+    "evidence_type": "statistical",
+    "scope_conditions": "Issuer disclosure; group scopes include overseas assets",
+    "entities": [],
+    "time_period": "2025",
+    "region": "China plus overseas",
+    "confidence": "high"
+  },
+  {
+    "claim": "Sun tissue capacity exceeds0.5Mt in Shandong and Guangxi",
+    "quoted_support": "目前，公司在山东、广西两大基地均布局有生活用纸项目，\n整体年产能超50 万吨",
+    "numbers": [
+      "50万吨"
+    ],
+    "source_note_id": "证券代码002078",
+    "stance": "neutral",
+    "stance_target": "Group boundaries matter",
+    "evidence_type": "statistical",
+    "scope_conditions": "Issuer disclosure; group scopes include overseas assets",
+    "entities": [],
+    "time_period": "2025",
+    "region": "China plus overseas",
+    "confidence": "high"
+  }
+]

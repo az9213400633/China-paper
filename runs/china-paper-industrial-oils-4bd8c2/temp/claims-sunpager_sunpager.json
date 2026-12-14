@@ -1,0 +1,36 @@
+[
+  {
+    "claim": "Shandong base combines three plant areas.",
+    "stance": "neutral",
+    "stance_target": "China mill capacity geography and operational lubricant demand",
+    "evidence_type": "statistical",
+    "scope_conditions": "Undated corporate page; not audited current production",
+    "quoted_support": "It consists of the plant area in the headquarters of Yanzhou District, Jining, the Yandian plant area and Zoucheng Honghe plant area, with an annual production capacity of 8,000,000-ton paper and pulp.",
+    "numbers": [
+      "8,000,000-ton"
+    ],
+    "entities": [
+      "Sun Paper"
+    ],
+    "time_period": "undated",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "sunpager_sunpager"
+  },
+  {
+    "claim": "Sun Shandong makes diverse paper and pulp products.",
+    "stance": "neutral",
+    "stance_target": "China mill capacity geography and operational lubricant demand",
+    "evidence_type": "statistical",
+    "scope_conditions": "Undated corporate page; not audited current production",
+    "quoted_support": "The base boasts world-leading pulping and papermaking lines, and has formed a product structure led by high-end cultural paper, high-end coated paper, high-end coated packaging board, high-end industrial packaging paper, high-end paper for daily use, special fiber dissolving pulp, and special paper, etc.",
+    "numbers": [],
+    "entities": [
+      "Sun Paper"
+    ],
+    "time_period": "undated",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "sunpager_sunpager"
+  }
+]

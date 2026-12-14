@@ -1,0 +1,18 @@
+[
+  {
+    "claim": "Better filters reduce maintenance frequency.",
+    "stance": "neutral",
+    "stance_target": "Annual oil demand must distinguish inventory, service interval, leakage, filters, grease and fuel",
+    "evidence_type": "anecdotal",
+    "scope_conditions": "Manufacturer-specific examples or laboratory data, not China-wide annual intensity",
+    "quoted_support": "The Hy-Pro elements reached terminal ∆P 17 days after installation, doubling the service life of the previous elements.",
+    "numbers": [],
+    "entities": [
+      "glenn-bennett-filtration-paper-machine-lube"
+    ],
+    "time_period": "source-specific",
+    "region": "global/not China-specific",
+    "confidence": "medium",
+    "source_note_id": "glenn-bennett-filtration-paper-machine-lube"
+  }
+]

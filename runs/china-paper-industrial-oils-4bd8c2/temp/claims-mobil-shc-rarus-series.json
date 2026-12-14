@@ -1,0 +1,56 @@
+[
+  {
+    "claim": "Synthetic compressor oils intended rotary screw and vane compressors",
+    "quoted_support": "pelumasan sekrup rotari tugas berat dan kompresor udara baling-baling",
+    "numbers": [],
+    "stance": "neutral",
+    "stance_target": "Compressor oils form separate functional segment",
+    "evidence_type": "empirical",
+    "scope_conditions": "Manufacturer specification, Indonesian primary webpage",
+    "entities": [
+      "Mobil"
+    ],
+    "time_period": "current webpage",
+    "region": "Global",
+    "confidence": "high",
+    "source_note_id": "mobil-shc-rarus-series"
+  },
+  {
+    "claim": "Continuous discharge temperatures up to200C",
+    "quoted_support": "suhu pelepasan hingga 200ºC",
+    "numbers": [
+      "200C"
+    ],
+    "stance": "neutral",
+    "stance_target": "Compressor oils form separate functional segment",
+    "evidence_type": "empirical",
+    "scope_conditions": "Manufacturer specification, Indonesian primary webpage",
+    "entities": [
+      "Mobil"
+    ],
+    "time_period": "current webpage",
+    "region": "Global",
+    "confidence": "high",
+    "source_note_id": "mobil-shc-rarus-series"
+  },
+  {
+    "claim": "Specific gravities about0.865–0.878",
+    "quoted_support": "0,878  |  0,868  |  0,865",
+    "numbers": [
+      "0.878",
+      "0.868",
+      "0.865"
+    ],
+    "stance": "neutral",
+    "stance_target": "Compressor oils form separate functional segment",
+    "evidence_type": "empirical",
+    "scope_conditions": "Manufacturer specification, Indonesian primary webpage",
+    "entities": [
+      "Mobil"
+    ],
+    "time_period": "current webpage",
+    "region": "Global",
+    "confidence": "high",
+    "source_note_id": "mobil-shc-rarus-series"
+  }
+]

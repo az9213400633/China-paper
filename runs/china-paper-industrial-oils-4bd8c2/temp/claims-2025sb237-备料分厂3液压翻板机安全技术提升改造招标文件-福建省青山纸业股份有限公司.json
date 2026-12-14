@@ -1,0 +1,50 @@
+[
+  {
+    "claim": "举升重量：80t",
+    "stance": "neutral",
+    "stance_target": "Integrated mill boundary and lubricant system mapping",
+    "evidence_type": "empirical",
+    "scope_conditions": "Qingshan site-specific; no annual consumption quantity",
+    "quoted_support": "举升重量：80t",
+    "numbers": [],
+    "entities": [
+      "Qingshan Paper"
+    ],
+    "time_period": "2025",
+    "region": "Sanming Fujian China",
+    "confidence": "high",
+    "source_note_id": "2025sb237-备料分厂3液压翻板机安全技术提升改造招标文件-福建省青山纸业股份有限公司"
+  },
+  {
+    "claim": "（7）系统动力：45kW",
+    "stance": "neutral",
+    "stance_target": "Integrated mill boundary and lubricant system mapping",
+    "evidence_type": "empirical",
+    "scope_conditions": "Qingshan site-specific; no annual consumption quantity",
+    "quoted_support": "（7）系统动力：45kW",
+    "numbers": [],
+    "entities": [
+      "Qingshan Paper"
+    ],
+    "time_period": "2025",
+    "region": "Sanming Fujian China",
+    "confidence": "high",
+    "source_note_id": "2025sb237-备料分厂3液压翻板机安全技术提升改造招标文件-福建省青山纸业股份有限公司"
+  },
+  {
+    "claim": "）两侧升降油缸油泵压力为25Mpa。",
+    "stance": "neutral",
+    "stance_target": "Integrated mill boundary and lubricant system mapping",
+    "evidence_type": "empirical",
+    "scope_conditions": "Qingshan site-specific; no annual consumption quantity",
+    "quoted_support": "）两侧升降油缸油泵压力为25Mpa。",
+    "numbers": [],
+    "entities": [
+      "Qingshan Paper"
+    ],
+    "time_period": "2025",
+    "region": "Sanming Fujian China",
+    "confidence": "high",
+    "source_note_id": "2025sb237-备料分厂3液压翻板机安全技术提升改造招标文件-福建省青山纸业股份有限公司"
+  }
+]

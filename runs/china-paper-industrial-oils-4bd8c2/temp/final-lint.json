@@ -1,0 +1,547 @@
+{
+  "ok": true,
+  "data": {
+    "issues": [
+      {
+        "rule": "uncurated",
+        "severity": "warning",
+        "note_id": "shanying-international-4",
+        "note_path": "research/notes/shanying-international-4.md",
+        "message": "Note is deprecated but missing tier/content_type. Run curation pass."
+      },
+      {
+        "rule": "uncurated",
+        "severity": "warning",
+        "note_id": "2026年11月25日009版-广西日报数字报刊",
+        "note_path": "research/notes/2026年11月25日009版-广西日报数字报刊.md",
+        "message": "Note is deprecated but missing tier/content_type. Run curation pass."
+      },
+      {
+        "rule": "uncurated",
+        "severity": "warning",
+        "note_id": "environmental-impact-assessment-and-environmental-auditing-in-the-pulp-and-paper",
+        "note_path": "research/notes/environmental-impact-assessment-and-environmental-auditing-in-the-pulp-and-paper.md",
+        "message": "Note is deprecated but missing tier/content_type. Run curation pass."
+      },
+      {
+        "rule": "uncurated",
+        "severity": "warning",
+        "note_id": "substantial-reduction-in-oil-consumption-nordic-paper",
+        "note_path": "research/notes/substantial-reduction-in-oil-consumption-nordic-paper.md",
+        "message": "Note is deprecated but missing tier/content_type. Run curation pass."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "annual-oil-input",
+        "message": "Tag 'annual-oil-input' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "capacity-utilization-risk",
+        "message": "Tag 'capacity-utilization-risk' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "company-economics",
+        "message": "Tag 'company-economics' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "company-footprint",
+        "message": "Tag 'company-footprint' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "company-utilities",
+        "message": "Tag 'company-utilities' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "condition-monitoring",
+        "message": "Tag 'condition-monitoring' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "converting-boundary",
+        "message": "Tag 'converting-boundary' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "converting-exclusion",
+        "message": "Tag 'converting-exclusion' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "derivative-of:c-a-s-e-s-t-u-d-y",
+        "message": "Tag 'derivative-of:c-a-s-e-s-t-u-d-y' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "derivative-of:shell-ecosafe-s3-du",
+        "message": "Tag 'derivative-of:shell-ecosafe-s3-du' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "estimation-methodology",
+        "message": "Tag 'estimation-methodology' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "filtration-case",
+        "message": "Tag 'filtration-case' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "filtration-methodology",
+        "message": "Tag 'filtration-methodology' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "fuel-exclusion",
+        "message": "Tag 'fuel-exclusion' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "historical-china",
+        "message": "Tag 'historical-china' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "industry-risk",
+        "message": "Tag 'industry-risk' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "industry-statistics",
+        "message": "Tag 'industry-statistics' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "lubricant-density",
+        "message": "Tag 'lubricant-density' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "lubricant-intensity",
+        "message": "Tag 'lubricant-intensity' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "lubricant-inventory",
+        "message": "Tag 'lubricant-inventory' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "lubricant-taxonomy",
+        "message": "Tag 'lubricant-taxonomy' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "maintenance-methodology",
+        "message": "Tag 'maintenance-methodology' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "mill-capacity",
+        "message": "Tag 'mill-capacity' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "oem-auxiliary-schedule",
+        "message": "Tag 'oem-auxiliary-schedule' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "oil-balance-scope-conflict",
+        "message": "Tag 'oil-balance-scope-conflict' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "oil-life-extension",
+        "message": "Tag 'oil-life-extension' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "oil-volume-boundaries",
+        "message": "Tag 'oil-volume-boundaries' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "operating-status",
+        "message": "Tag 'operating-status' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "overcapacity",
+        "message": "Tag 'overcapacity' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "plant-geography",
+        "message": "Tag 'plant-geography' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "procurement-time-scope",
+        "message": "Tag 'procurement-time-scope' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "provincial-statistics",
+        "message": "Tag 'provincial-statistics' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "regional-capacity",
+        "message": "Tag 'regional-capacity' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "turbine-oil-life",
+        "message": "Tag 'turbine-oil-life' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "utilization-risk",
+        "message": "Tag 'utilization-risk' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "singleton-tags",
+        "severity": "info",
+        "note_id": "water-contamination",
+        "message": "Tag 'water-contamination' is used by only 1 note. Consider merging."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "annual-report",
+        "note_path": "research/notes/annual-report.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "五洲特种纸业集团股份有限公司2025-年年度报告-2",
+        "note_path": "research/notes/五洲特种纸业集团股份有限公司2025-年年度报告-2.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "2026年11月25日009版-广西日报数字报刊",
+        "note_path": "research/notes/2026年11月25日009版-广西日报数字报刊.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "济宁市人民政府-县区动态-山东造纸产业四新技术交流推广会议在兖举行",
+        "note_path": "research/notes/济宁市人民政府-县区动态-山东造纸产业四新技术交流推广会议在兖举行.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "application-pulp-and-paper",
+        "note_path": "research/notes/application-pulp-and-paper.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "paper-mill-downtime-avoidance-south-carolina",
+        "note_path": "research/notes/paper-mill-downtime-avoidance-south-carolina.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "ota-case-study-seaman-paper-massgov",
+        "note_path": "research/notes/ota-case-study-seaman-paper-massgov.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "environmental-impact-assessment-and-environmental-auditing-in-the-pulp-and-paper",
+        "note_path": "research/notes/environmental-impact-assessment-and-environmental-auditing-in-the-pulp-and-paper.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "wood-and-paper-industry-oils-greases-and-fluids-total-lubricants-uk",
+        "note_path": "research/notes/wood-and-paper-industry-oils-greases-and-fluids-total-lubricants-uk.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "substantial-reduction-in-oil-consumption-nordic-paper",
+        "note_path": "research/notes/substantial-reduction-in-oil-consumption-nordic-paper.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "error-page-shell-global",
+        "note_path": "research/notes/error-page-shell-global.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "paper-mill-successfully-reduces-operating-costs-by-40-pall-corporation",
+        "note_path": "research/notes/paper-mill-successfully-reduces-operating-costs-by-40-pall-corporation.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "c-a-s-e-s-t-u-d-y",
+        "note_path": "research/notes/c-a-s-e-s-t-u-d-y.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "glenn-bennett-filtration-paper-machine-lube",
+        "note_path": "research/notes/glenn-bennett-filtration-paper-machine-lube.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "paper-machine-lubrication",
+        "note_path": "research/notes/paper-machine-lubrication.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "纸浆和造纸厂化学品消耗量-fastmarkets",
+        "note_path": "research/notes/纸浆和造纸厂化学品消耗量-fastmarkets.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "global-pulp-market-2026",
+        "note_path": "research/notes/global-pulp-market-2026.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "pulp-and-paper-industry-analysis-2026-risks-and-outlook-coface",
+        "note_path": "research/notes/pulp-and-paper-industry-analysis-2026-risks-and-outlook-coface.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "filter-plugging-reduced-in-paper-mill-new-england",
+        "note_path": "research/notes/filter-plugging-reduced-in-paper-mill-new-england.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "overcapacity-in-chinas-paper-industry-calls-for-production-cuts-china-pulp-paper",
+        "note_path": "research/notes/overcapacity-in-chinas-paper-industry-calls-for-production-cuts-china-pulp-paper.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "paper-machine-oils-chevron-lubricants-us",
+        "note_path": "research/notes/paper-machine-oils-chevron-lubricants-us.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "overcapacity-five-new-mega-projects-added-to-chinas-paper-industry-in-2025-china",
+        "note_path": "research/notes/overcapacity-five-new-mega-projects-added-to-chinas-paper-industry-in-2025-china.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "建设项目环境影响报告表",
+        "note_path": "research/notes/建设项目环境影响报告表.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "paper-mill-tan-delta-systems-plc",
+        "note_path": "research/notes/paper-mill-tan-delta-systems-plc.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "orphaned-notes",
+        "severity": "info",
+        "note_id": "当前位置绿色造纸",
+        "note_path": "research/notes/当前位置绿色造纸.md",
+        "message": "Note is orphaned (no links in or out)."
+      },
+      {
+        "rule": "numeric-consistency",
+        "severity": "warning",
+        "note_id": "<report>",
+        "note_path": "C:\\Users\\Alexander Zalipaev\\ai-research\\research\\notes\\final_report_china-paper-industrial-oils-4bd8c2.md",
+        "message": "Number '0,990' in the final report appears in no claim or cited note body. If it is derived arithmetic, fine; otherwise verify it against a source or remove it."
+      },
+      {
+        "rule": "numeric-consistency",
+        "severity": "warning",
+        "note_id": "<report>",
+        "note_path": "C:\\Users\\Alexander Zalipaev\\ai-research\\research\\notes\\final_report_china-paper-industrial-oils-4bd8c2.md",
+        "message": "Number '11,175' in the final report appears in no claim or cited note body. If it is derived arithmetic, fine; otherwise verify it against a source or remove it."
+      },
+      {
+        "rule": "numeric-consistency",
+        "severity": "warning",
+        "note_id": "<report>",
+        "note_path": "C:\\Users\\Alexander Zalipaev\\ai-research\\research\\notes\\final_report_china-paper-industrial-oils-4bd8c2.md",
+        "message": "Number '11,6656' in the final report appears in no claim or cited note body. If it is derived arithmetic, fine; otherwise verify it against a source or remove it."
+      },
+      {
+        "rule": "numeric-consistency",
+        "severity": "warning",
+        "note_id": "<report>",
+        "note_path": "C:\\Users\\Alexander Zalipaev\\ai-research\\research\\notes\\final_report_china-paper-industrial-oils-4bd8c2.md",
+        "message": "Number '14,767' in the final report appears in no claim or cited note body. If it is derived arithmetic, fine; otherwise verify it against a source or remove it."
+      },
+      {
+        "rule": "numeric-consistency",
+        "severity": "warning",
+        "note_id": "<report>",
+        "note_path": "C:\\Users\\Alexander Zalipaev\\ai-research\\research\\notes\\final_report_china-paper-industrial-oils-4bd8c2.md",
+        "message": "Number '16,781' in the final report appears in no claim or cited note body. If it is derived arithmetic, fine; otherwise verify it against a source or remove it."
+      },
+      {
+        "rule": "numeric-consistency",
+        "severity": "warning",
+        "note_id": "<report>",
+        "note_path": "C:\\Users\\Alexander Zalipaev\\ai-research\\research\\notes\\final_report_china-paper-industrial-oils-4bd8c2.md",
+        "message": "Number '164,054' in the final report appears in no claim or cited note body. If it is derived arithmetic, fine; otherwise verify it against a source or remove it."
+      },
+      {
+        "rule": "numeric-consistency",
+        "severity": "warning",
+        "note_id": "<report>",
+        "note_path": "C:\\Users\\Alexander Zalipaev\\ai-research\\research\\notes\\final_report_china-paper-industrial-oils-4bd8c2.md",
+        "message": "Number '23,8523' in the final report appears in no claim or cited note body. If it is derived arithmetic, fine; otherwise verify it against a source or remove it."
+      },
+      {
+        "rule": "numeric-consistency",
+        "severity": "warning",
+        "note_id": "<report>",
+        "note_path": "C:\\Users\\Alexander Zalipaev\\ai-research\\research\\notes\\final_report_china-paper-industrial-oils-4bd8c2.md",
+        "message": "Number '28,59%' in the final report appears in no claim or cited note body. If it is derived arithmetic, fine; otherwise verify it against a source or remove it."
+      },
+      {
+        "rule": "numeric-consistency",
+        "severity": "warning",
+        "note_id": "<report>",
+        "note_path": "C:\\Users\\Alexander Zalipaev\\ai-research\\research\\notes\\final_report_china-paper-industrial-oils-4bd8c2.md",
+        "message": "Number '3,74%' in the final report appears in no claim or cited note body. If it is derived arithmetic, fine; otherwise verify it against a source or remove it."
+      },
+      {
+        "rule": "numeric-consistency",
+        "severity": "warning",
+        "note_id": "<report>",
+        "note_path": "C:\\Users\\Alexander Zalipaev\\ai-research\\research\\notes\\final_report_china-paper-industrial-oils-4bd8c2.md",
+        "message": "Number '35,313' in the final report appears in no claim or cited note body. If it is derived arithmetic, fine; otherwise verify it against a source or remove it."
+      },
+      {
+        "rule": "numeric-consistency",
+        "severity": "warning",
+        "note_id": "<report>",
+        "note_path": "C:\\Users\\Alexander Zalipaev\\ai-research\\research\\notes\\final_report_china-paper-industrial-oils-4bd8c2.md",
+        "message": "Number '39,876' in the final report appears in no claim or cited note body. If it is derived arithmetic, fine; otherwise verify it against a source or remove it."
+      },
+      {
+        "rule": "numeric-consistency",
+        "severity": "warning",
+        "note_id": "<report>",
+        "note_path": "C:\\Users\\Alexander Zalipaev\\ai-research\\research\\notes\\final_report_china-paper-industrial-oils-4bd8c2.md",
+        "message": "Number '56,55%' in the final report appears in no claim or cited note body. If it is derived arithmetic, fine; otherwise verify it against a source or remove it."
+      },
+      {
+        "rule": "numeric-consistency",
+        "severity": "warning",
+        "note_id": "<report>",
+        "note_path": "C:\\Users\\Alexander Zalipaev\\ai-research\\research\\notes\\final_report_china-paper-industrial-oils-4bd8c2.md",
+        "message": "Number '59,3%' in the final report appears in no claim or cited note body. If it is derived arithmetic, fine; otherwise verify it against a source or remove it."
+      },
+      {
+        "rule": "numeric-consistency",
+        "severity": "warning",
+        "note_id": "<report>",
+        "note_path": "C:\\Users\\Alexander Zalipaev\\ai-research\\research\\notes\\final_report_china-paper-industrial-oils-4bd8c2.md",
+        "message": "Number '63,78%' in the final report appears in no claim or cited note body. If it is derived arithmetic, fine; otherwise verify it against a source or remove it."
+      },
+      {
+        "rule": "numeric-consistency",
+        "severity": "warning",
+        "note_id": "<report>",
+        "note_path": "C:\\Users\\Alexander Zalipaev\\ai-research\\research\\notes\\final_report_china-paper-industrial-oils-4bd8c2.md",
+        "message": "Number '64,57%' in the final report appears in no claim or cited note body. If it is derived arithmetic, fine; otherwise verify it against a source or remove it."
+      },
+      {
+        "rule": "numeric-consistency",
+        "severity": "warning",
+        "note_id": "<report>",
+        "note_path": "C:\\Users\\Alexander Zalipaev\\ai-research\\research\\notes\\final_report_china-paper-industrial-oils-4bd8c2.md",
+        "message": "Number '65,43%' in the final report appears in no claim or cited note body. If it is derived arithmetic, fine; otherwise verify it against a source or remove it."
+      }
+    ],
+    "summary": {
+      "errors": 0,
+      "warnings": 20,
+      "info": 61,
+      "total": 81
+    }
+  },
+  "count": 81,
+  "vault": "C:\\Users\\Alexander Zalipaev\\ai-research",
+  "timestamp": "2026-12-05T05:51:46.668517+00:00"
+}

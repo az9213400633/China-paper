@@ -1,0 +1,74 @@
+{
+    "tensions":  [
+                     {
+                         "name":  "Larger machines versus smaller working oil inventories",
+                         "resolution":  "Reject throughput-to-oil-stock proportionality. SKF supplies a mechanism and named site demonstrating design decoupling; STLE provides historical engineering scale. Both can be true; current China inventory per output remains unmeasured. Use independent inventory/output sensitivity.",
+                         "side_b":  {
+                                        "position":  "Improved reservoir design reduces working inventory without reducing circulation flow.",
+                                        "evidence":  "SKF total-system30–50% reduction and named Tervasaari tank8to3m3 at same flow.",
+                                        "proponents":  [
+                                                           "improved-lubrication-in-paper-machines-evolution",
+                                                           "a-partnership-for-paper-evolution"
+                                                       ]
+                                    },
+                         "side_a":  {
+                                        "position":  "Higher speed/load and oil circulation requirements can enlarge lubricant systems.",
+                                        "evidence":  "STLE reports20kL wet+20kL dry and SKF describes traditional growth of tanks.",
+                                        "proponents":  [
+                                                           "t-r-i-b-o-l-o-g-y-l-u-b-r-i-c-at-i-o-n-t-e-c-h-n-o-l-o-g-y",
+                                                           "improved-lubrication-in-paper-machines-evolution"
+                                                       ]
+                                    },
+                         "decision_relevance":  "high",
+                         "origin":  "orphan-scan"
+                     },
+                     {
+                         "name":  "Historical short drains versus long service regimes",
+                         "resolution":  "Use operating-regime scenarios, not a chronological claim that every Chinese mill evolved to long drains. Evidence establishes possible regimes, not current population weights. Annualize losses and scheduled replacements separately; treat working inventory and renewal as distinct levers.",
+                         "side_b":  {
+                                        "position":  "Condition management can prolong drains and reduce recurring purchases.",
+                                        "evidence":  "SKF named5–10years; Shell roller system1to4years; selected Mobil10+years5%makeup.",
+                                        "proponents":  [
+                                                           "improved-lubrication-in-paper-machines-evolution",
+                                                           "read-our-winning-case-studies-shell-global",
+                                                           "efficient-lubricant"
+                                                       ]
+                                    },
+                         "side_a":  {
+                                        "position":  "Leakage and relatively short replacement periods can sustain substantial fresh-oil use.",
+                                        "evidence":  "Historical Sinopec presentation mineral1.5+years/synthetic2.5+years and STLE old-machine300L/week.",
+                                        "proponents":  [
+                                                           "全面润滑管理及对造纸行业发展的影响",
+                                                           "t-r-i-b-o-l-o-g-y-l-u-b-r-i-c-at-i-o-n-t-e-c-h-n-o-l-o-g-y"
+                                                       ]
+                                    },
+                         "decision_relevance":  "high",
+                         "origin":  "comparisons"
+                     },
+                     {
+                         "name":  "Integrated growth opportunities versus recurrent volume restraint",
+                         "resolution":  "Separate commissioned inventory, actual running equipment, first fill and recurrent renewal. Prioritize integrated sites for equipment audits without asserting a measured oil premium. Use explicit break-even:10% inventory growth offset by5to5.64year drains under stated makeup assumption. No inference that output growth equals oil growth.",
+                         "side_b":  {
+                                        "position":  "Overcapacity, operating interruptions and longer oil life constrain recurring fresh-oil growth.",
+                                        "evidence":  "Fujian demand/overcapacity pressure; Chenming2025outage then2026restart; Shell drain extension.",
+                                        "proponents":  [
+                                                           "2025年福建省造纸行业产销运行概况-纸业观察网-资讯中心",
+                                                           "山东晨鸣纸业集团股份有限公司2026-年第一季度报告",
+                                                           "read-our-winning-case-studies-shell-global"
+                                                       ]
+                                    },
+                         "side_a":  {
+                                        "position":  "Integrated pulping and new commissioning add equipment, first fills and potential customers.",
+                                        "evidence":  "ND/site capacities, Huazhong captive generation, Guangdong projects and new pulp lines.",
+                                        "proponents":  [
+                                                           "shanying-international-2",
+                                                           "major-milestones-nine-dragons-paper-holdings-limited",
+                                                           "2025-年广东省造纸行业运行情况"
+                                                       ]
+                                    },
+                         "decision_relevance":  "high",
+                         "origin":  "comparisons"
+                     }
+                 ],
+    "method":  "Full-body orphan scan: SKF improved lubrication, Valmet maintenance, Shell case studies, ND profile, Dongguan base, Guangdong2025, Fujian2025, Qingshan094 tender, Fastmarkets chemical methodology, STLE2005. These are engineering/decision tensions across different systems, not manufactured same-population expert disputes."
+}

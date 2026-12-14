@@ -1,0 +1,241 @@
+[
+  {
+    "claim": "Virginia dryer system contains two6000gallon reservoirs",
+    "quoted_support": "for the two 6,000-gallon reservoirs of the machine’s \ndryer lubrication system.",
+    "numbers": [
+      "6000 gallons x2"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "efficient-lubricant"
+  },
+  {
+    "claim": "Virginia original fill lasted>18years",
+    "quoted_support": "Original fill oil lasted more than\n18 years",
+    "numbers": [
+      "18 years"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "efficient-lubricant"
+  },
+  {
+    "claim": "NorthCarolina yearly topup only5%",
+    "quoted_support": "very low \ntop-off volume (5% annually)",
+    "numbers": [
+      "5% annually"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "efficient-lubricant"
+  },
+  {
+    "claim": "NorthCarolina oil over10years without reservoir replacement",
+    "quoted_support": "go 10+ years without a reservoir change out.",
+    "numbers": [
+      "10+ years"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "efficient-lubricant"
+  },
+  {
+    "claim": "Ohio compressor drain interval doubled",
+    "quoted_support": "extension in oil \ndrain intervals from 8,000 hours to 16,000 hours",
+    "numbers": [
+      "8000h",
+      "16000h"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "efficient-lubricant"
+  },
+  {
+    "claim": "Compressor case six air compressors",
+    "quoted_support": "An Ohio paper mill operates six Quincy air compressors",
+    "numbers": [
+      "6"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "efficient-lubricant"
+  },
+  {
+    "claim": "Dutch grease interval tripled",
+    "quoted_support": "The re-greasing intervals were safely extended from 6 to 18 weeks.",
+    "numbers": [
+      "6weeks",
+      "18weeks"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "efficient-lubricant"
+  },
+  {
+    "claim": "LEIPA PM4 annual output300kt is energy case",
+    "quoted_support": "produces 300,000 tons of LWC paper annually",
+    "numbers": [
+      "300000t/year"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "efficient-lubricant"
+  },
+  {
+    "claim": "LEIPA energy consumption reduction3%",
+    "quoted_support": "reduced energy consumption on average \nby 3%",
+    "numbers": [
+      "3%"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "efficient-lubricant"
+  },
+  {
+    "claim": "Tissue Yankee gearbox uses gear oil",
+    "quoted_support": "recommended switching to Mobil SHC™ Gear 220\nsynthetic gear oil",
+    "numbers": [
+      "ISO VG220"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "efficient-lubricant"
+  },
+  {
+    "claim": "Lubricants cover circulation hydraulics compressors gears",
+    "quoted_support": "including hydraulic, compressor, gear \noils and greases",
+    "numbers": [],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "efficient-lubricant"
+  },
+  {
+    "claim": "Severe machine temperatures exceed200C",
+    "quoted_support": "steam \ntemperatures exceeding 200°C",
+    "numbers": [
+      "200C"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "efficient-lubricant"
+  },
+  {
+    "claim": "Food packaging lubricant contamination relevant",
+    "quoted_support": "the chance of accidental \nand/or routine leakage into or onto the final product.",
+    "numbers": [],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "efficient-lubricant"
+  },
+  {
+    "claim": "Paper speed over2000m/min",
+    "quoted_support": "paper \nmachinery operating at speeds over 2,000 m/min",
+    "numbers": [
+      "2000m/min"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "efficient-lubricant"
+  },
+  {
+    "claim": "Hainan Jinhai grease case not oil-tonnage case",
+    "quoted_support": "36 bearings on its nine sets of pulp washing \nmachines",
+    "numbers": [
+      "36",
+      "9"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "efficient-lubricant"
+  }
+]

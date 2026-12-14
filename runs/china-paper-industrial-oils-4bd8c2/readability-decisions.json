@@ -1,0 +1,15 @@
+{
+  "total_recommendations": 3,
+  "applied": [
+    "rec-1",
+    "rec-2"
+  ],
+  "skipped": [
+    {
+      "id": "rec-3",
+      "reason": "Keep related APP ownership and nonduplication explanation as a connected paragraph beside the existing capacity table."
+    }
+  ],
+  "edit_failures": [],
+  "net_char_delta_actual": 45
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "claim": "Jining147 supplychain firms",
+    "quoted_support": "济宁市造纸产业链相关企业已达147家",
+    "numbers": [
+      "147"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "statistical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "China",
+    "confidence": "medium",
+    "source_note_id": "济宁市人民政府-县区动态-山东造纸产业四新技术交流推广会议在兖举行"
+  },
+  {
+    "claim": "116 above-size firms",
+    "quoted_support": "其中规上工业企业116家",
+    "numbers": [
+      "116"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "statistical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "China",
+    "confidence": "medium",
+    "source_note_id": "济宁市人民政府-县区动态-山东造纸产业四新技术交流推广会议在兖举行"
+  },
+  {
+    "claim": "9Mt combined pulp-paper capacity31%Shandong",
+    "quoted_support": "浆纸总产能900万吨，占全省总产能的31%",
+    "numbers": [
+      "900万吨",
+      "31%"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "statistical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "China",
+    "confidence": "medium",
+    "source_note_id": "济宁市人民政府-县区动态-山东造纸产业四新技术交流推广会议在兖举行"
+  }
+]

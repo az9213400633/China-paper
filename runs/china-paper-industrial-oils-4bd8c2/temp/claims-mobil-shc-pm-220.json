@@ -1,0 +1,44 @@
+[
+  {
+    "claim": "Synthetic circulating oils for paper machines",
+    "quoted_support": "synthetic lubricants specifically designed for the most demanding industrial paper machine circulating systems.",
+    "numbers": [],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "mobil-shc-pm-220"
+  },
+  {
+    "claim": "Designed for gears bearings",
+    "quoted_support": "protection of gears and bearings",
+    "numbers": [],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "mobil-shc-pm-220"
+  },
+  {
+    "claim": "Separates water for extended operations",
+    "quoted_support": "They readily separate water and retain their colour characteristics for extended periods of operation under severe conditions.",
+    "numbers": [],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "mobil-shc-pm-220"
+  }
+]

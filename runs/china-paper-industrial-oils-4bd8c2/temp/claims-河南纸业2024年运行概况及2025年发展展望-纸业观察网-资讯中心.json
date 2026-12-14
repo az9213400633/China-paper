@@ -1,0 +1,66 @@
+[
+  {
+    "claim": "全省规模以上造纸和纸制品制造企业约405家，从业人员约4.58万人;营业收入465.22亿元，同比增长5.7%。",
+    "stance": "neutral",
+    "stance_target": "China mill count, production, capacity and regional concentration",
+    "evidence_type": "statistical",
+    "scope_conditions": "Company nameplate or provincial above-scale series; do not mix with CPA series",
+    "quoted_support": "全省规模以上造纸和纸制品制造企业约405家，从业人员约4.58万人;营业收入465.22亿元，同比增长5.7%。",
+    "numbers": [],
+    "entities": [
+      "河南纸业2024年运行概况及2025年发展展望-纸业观察网-资讯中心"
+    ],
+    "time_period": "2024",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "河南纸业2024年运行概况及2025年发展展望-纸业观察网-资讯中心"
+  },
+  {
+    "claim": "其中，机制纸及纸板制造企业约70家，2024年实际总产量443.52万t，同比增长2.33%;",
+    "stance": "neutral",
+    "stance_target": "China mill count, production, capacity and regional concentration",
+    "evidence_type": "statistical",
+    "scope_conditions": "Company nameplate or provincial above-scale series; do not mix with CPA series",
+    "quoted_support": "其中，机制纸及纸板制造企业约70家，2024年实际总产量443.52万t，同比增长2.33%;",
+    "numbers": [],
+    "entities": [
+      "河南纸业2024年运行概况及2025年发展展望-纸业观察网-资讯中心"
+    ],
+    "time_period": "2024",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "河南纸业2024年运行概况及2025年发展展望-纸业观察网-资讯中心"
+  },
+  {
+    "claim": "河南省造纸企业主要分布在新乡、焦作、周口、驻马店、濮阳、郑州等地区，2024年全省造纸企业生产能力超过10万t的企业23家，占全省产量的85%以上;",
+    "stance": "neutral",
+    "stance_target": "China mill count, production, capacity and regional concentration",
+    "evidence_type": "statistical",
+    "scope_conditions": "Company nameplate or provincial above-scale series; do not mix with CPA series",
+    "quoted_support": "河南省造纸企业主要分布在新乡、焦作、周口、驻马店、濮阳、郑州等地区，2024年全省造纸企业生产能力超过10万t的企业23家，占全省产量的85%以上;",
+    "numbers": [],
+    "entities": [
+      "河南纸业2024年运行概况及2025年发展展望-纸业观察网-资讯中心"
+    ],
+    "time_period": "2024",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "河南纸业2024年运行概况及2025年发展展望-纸业观察网-资讯中心"
+  },
+  {
+    "claim": "新乡新亚、河南鸿泰、河南耀中等部分造纸机处于停车半停产状态，产量急速下降，全年处于亏损状态。",
+    "stance": "neutral",
+    "stance_target": "China mill count, production, capacity and regional concentration",
+    "evidence_type": "statistical",
+    "scope_conditions": "Company nameplate or provincial above-scale series; do not mix with CPA series",
+    "quoted_support": "新乡新亚、河南鸿泰、河南耀中等部分造纸机处于停车半停产状态，产量急速下降，全年处于亏损状态。",
+    "numbers": [],
+    "entities": [
+      "河南纸业2024年运行概况及2025年发展展望-纸业观察网-资讯中心"
+    ],
+    "time_period": "2024",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "河南纸业2024年运行概况及2025年发展展望-纸业观察网-资讯中心"
+  }
+]

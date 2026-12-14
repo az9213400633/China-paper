@@ -1,0 +1,34 @@
+[
+  {
+    "claim": "公司主要产品为“青山牌”系列伸性纸袋纸、精制牛皮纸、溶解浆、竹木浆、风油精等产品，产品用途广泛，其中纸袋纸系列产品主要应用于水泥、化工、化肥、建材等的工业包装；",
+    "stance": "neutral",
+    "stance_target": "Integrated mill boundary and lubricant system mapping",
+    "evidence_type": "empirical",
+    "scope_conditions": "Qingshan site-specific; no annual consumption quantity",
+    "quoted_support": "公司主要产品为“青山牌”系列伸性纸袋纸、精制牛皮纸、溶解浆、竹木浆、风油精等产品，产品用途广泛，其中纸袋纸系列产品主要应用于水泥、化工、化肥、建材等的工业包装；",
+    "numbers": [],
+    "entities": [
+      "Qingshan Paper"
+    ],
+    "time_period": "undated",
+    "region": "Sanming Fujian China",
+    "confidence": "high",
+    "source_note_id": "走进青山-福建省青山纸业股份有限公司"
+  },
+  {
+    "claim": "福建省三明市沙县区青州镇青山纸业",
+    "stance": "neutral",
+    "stance_target": "Integrated mill boundary and lubricant system mapping",
+    "evidence_type": "empirical",
+    "scope_conditions": "Qingshan site-specific; no annual consumption quantity",
+    "quoted_support": "福建省三明市沙县区青州镇青山纸业",
+    "numbers": [],
+    "entities": [
+      "Qingshan Paper"
+    ],
+    "time_period": "undated",
+    "region": "Sanming Fujian China",
+    "confidence": "high",
+    "source_note_id": "走进青山-福建省青山纸业股份有限公司"
+  }
+]

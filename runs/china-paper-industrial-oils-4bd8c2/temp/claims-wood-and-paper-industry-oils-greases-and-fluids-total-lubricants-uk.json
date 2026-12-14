@@ -1,0 +1,50 @@
+[
+  {
+    "claim": "For paper, scope is circulating oils and greases; wood-panel fluids are separate.",
+    "stance": "neutral",
+    "stance_target": "Annual oil demand must distinguish inventory, service interval, leakage, filters, grease and fuel",
+    "evidence_type": "anecdotal",
+    "scope_conditions": "Manufacturer-specific examples or laboratory data, not China-wide annual intensity",
+    "quoted_support": "### Paper machine circulating oils",
+    "numbers": [],
+    "entities": [
+      "wood-and-paper-industry-oils-greases-and-fluids-total-lubricants-uk"
+    ],
+    "time_period": "source-specific",
+    "region": "global/not China-specific",
+    "confidence": "medium",
+    "source_note_id": "wood-and-paper-industry-oils-greases-and-fluids-total-lubricants-uk"
+  },
+  {
+    "claim": "### Paper industry greases",
+    "stance": "neutral",
+    "stance_target": "Annual oil demand must distinguish inventory, service interval, leakage, filters, grease and fuel",
+    "evidence_type": "anecdotal",
+    "scope_conditions": "Manufacturer-specific examples or laboratory data, not China-wide annual intensity",
+    "quoted_support": "### Paper industry greases",
+    "numbers": [],
+    "entities": [
+      "wood-and-paper-industry-oils-greases-and-fluids-total-lubricants-uk"
+    ],
+    "time_period": "source-specific",
+    "region": "global/not China-specific",
+    "confidence": "medium",
+    "source_note_id": "wood-and-paper-industry-oils-greases-and-fluids-total-lubricants-uk"
+  },
+  {
+    "claim": "  * Bohui Paper",
+    "stance": "neutral",
+    "stance_target": "Annual oil demand must distinguish inventory, service interval, leakage, filters, grease and fuel",
+    "evidence_type": "anecdotal",
+    "scope_conditions": "Manufacturer-specific examples or laboratory data, not China-wide annual intensity",
+    "quoted_support": "  * Bohui Paper",
+    "numbers": [],
+    "entities": [
+      "wood-and-paper-industry-oils-greases-and-fluids-total-lubricants-uk"
+    ],
+    "time_period": "source-specific",
+    "region": "global/not China-specific",
+    "confidence": "medium",
+    "source_note_id": "wood-and-paper-industry-oils-greases-and-fluids-total-lubricants-uk"
+  }
+]

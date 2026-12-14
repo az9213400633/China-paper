@@ -1,0 +1,18 @@
+[
+  {
+    "claim": "Sun Paper has established a wholly-owned subsidiary named Guangxi Sun Paper Co., Ltd., and developed a 3,500,000-ton capacity integrated forest-pulp-paper project at the Tieshan Port (Coastal) Industrial Park of Beihai as well as supporting product processing parks.",
+    "stance": "neutral",
+    "stance_target": "China mill capacity geography",
+    "evidence_type": "statistical",
+    "scope_conditions": "Undated corporate profile; verify operating status in filings",
+    "quoted_support": "Sun Paper has established a wholly-owned subsidiary named Guangxi Sun Paper Co., Ltd., and developed a 3,500,000-ton capacity integrated forest-pulp-paper project at the Tieshan Port (Coastal) Industrial Park of Beihai as well as supporting product processing parks.",
+    "numbers": [],
+    "entities": [
+      "sunpager_sunpager-2"
+    ],
+    "time_period": "undated",
+    "region": "China",
+    "confidence": "medium",
+    "source_note_id": "sunpager_sunpager-2"
+  }
+]

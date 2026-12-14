@@ -1,0 +1,47 @@
+[
+  {
+    "claim": "Forecast capacity additions may be postponed",
+    "quoted_support": "companies may postpone production depending on their own circumstances.",
+    "numbers": [],
+    "stance": "neutral",
+    "stance_target": "Capacity scope and operating status",
+    "evidence_type": "statistical",
+    "scope_conditions": "Dates, issuer scopes and project phases apply; converting excluded",
+    "entities": [],
+    "time_period": "as dated in source",
+    "region": "China except Coface global",
+    "confidence": "medium",
+    "source_note_id": "overcapacity-in-chinas-paper-industry-calls-for-production-cuts-china-pulp-paper"
+  },
+  {
+    "claim": "2026forecast not current installed base",
+    "quoted_support": "next year could see the release of 4.149 million tons of pulp capacity and 2.64 million tons of base paper capacity.",
+    "numbers": [
+      "4.149Mt",
+      "2.64Mt"
+    ],
+    "stance": "neutral",
+    "stance_target": "Capacity scope and operating status",
+    "evidence_type": "statistical",
+    "scope_conditions": "Dates, issuer scopes and project phases apply; converting excluded",
+    "entities": [],
+    "time_period": "as dated in source",
+    "region": "China except Coface global",
+    "confidence": "medium",
+    "source_note_id": "overcapacity-in-chinas-paper-industry-calls-for-production-cuts-china-pulp-paper"
+  },
+  {
+    "claim": "Sun normal except maintenance August2025",
+    "quoted_support": "normal operations except during maintenance periods, and no shutdowns have occurred.",
+    "numbers": [],
+    "stance": "neutral",
+    "stance_target": "Capacity scope and operating status",
+    "evidence_type": "statistical",
+    "scope_conditions": "Dates, issuer scopes and project phases apply; converting excluded",
+    "entities": [],
+    "time_period": "as dated in source",
+    "region": "China except Coface global",
+    "confidence": "medium",
+    "source_note_id": "overcapacity-in-chinas-paper-industry-calls-for-production-cuts-china-pulp-paper"
+  }
+]

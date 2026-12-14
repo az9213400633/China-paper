@@ -1,0 +1,50 @@
+[
+  {
+    "claim": "The group currently employs more than 12,000 people and has 14 manufacturing plants and 23 sales branches across the country.",
+    "stance": "neutral",
+    "stance_target": "China mill capacity geography",
+    "evidence_type": "statistical",
+    "scope_conditions": "Undated corporate profile; verify operating status in filings",
+    "quoted_support": "The group currently employs more than 12,000 people and has 14 manufacturing plants and 23 sales branches across the country.",
+    "numbers": [],
+    "entities": [
+      "tissue-business-unit-virgin-wood-pulp-base-paper-app-china"
+    ],
+    "time_period": "undated",
+    "region": "China",
+    "confidence": "medium",
+    "source_note_id": "tissue-business-unit-virgin-wood-pulp-base-paper-app-china"
+  },
+  {
+    "claim": "After completion, the industrial base will be able to produce 3.96 million tons of high-end household paper annually.",
+    "stance": "neutral",
+    "stance_target": "China mill capacity geography",
+    "evidence_type": "statistical",
+    "scope_conditions": "Undated corporate profile; verify operating status in filings",
+    "quoted_support": "After completion, the industrial base will be able to produce 3.96 million tons of high-end household paper annually.",
+    "numbers": [],
+    "entities": [
+      "tissue-business-unit-virgin-wood-pulp-base-paper-app-china"
+    ],
+    "time_period": "undated",
+    "region": "China",
+    "confidence": "medium",
+    "source_note_id": "tissue-business-unit-virgin-wood-pulp-base-paper-app-china"
+  },
+  {
+    "claim": "The first phase of the industrial base will produce 780,000 tons of high-end household paper and tissue for well-known brands such as Breeze and Emporia , with production expected to begin in the first half of 2022.",
+    "stance": "neutral",
+    "stance_target": "China mill capacity geography",
+    "evidence_type": "statistical",
+    "scope_conditions": "Undated corporate profile; verify operating status in filings",
+    "quoted_support": "The first phase of the industrial base will produce 780,000 tons of high-end household paper and tissue for well-known brands such as Breeze and Emporia , with production expected to begin in the first half of 2022.",
+    "numbers": [],
+    "entities": [
+      "tissue-business-unit-virgin-wood-pulp-base-paper-app-china"
+    ],
+    "time_period": "undated",
+    "region": "China",
+    "confidence": "medium",
+    "source_note_id": "tissue-business-unit-virgin-wood-pulp-base-paper-app-china"
+  }
+]

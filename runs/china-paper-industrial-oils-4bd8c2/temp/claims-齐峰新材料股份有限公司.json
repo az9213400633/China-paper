@@ -1,0 +1,50 @@
+[
+  {
+    "claim": "报告期内行业新增产能集中投放，市场竞争加剧，公司对部分产品销售价格进行了调整，影响了公司利润。",
+    "stance": "neutral",
+    "stance_target": "China pulp paper operating capacity and oil demand exposure",
+    "evidence_type": "statistical",
+    "scope_conditions": "Company or provincial report; distinguish installed, projected, and actual output",
+    "quoted_support": "报告期内行业新增产能集中投放，市场竞争加剧，公司对部分产品销售价格\n进行了调整，影响了公司利润。",
+    "numbers": [],
+    "entities": [
+      "齐峰新材料股份有限公司"
+    ],
+    "time_period": "2024",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "齐峰新材料股份有限公司"
+  },
+  {
+    "claim": "本年度实现营业收入33.88 亿元，比去年同期下降7.44%，实现归属于母公司股东的净利润11,232.19 万元，比去年同期下降52.56%。",
+    "stance": "neutral",
+    "stance_target": "China pulp paper operating capacity and oil demand exposure",
+    "evidence_type": "statistical",
+    "scope_conditions": "Company or provincial report; distinguish installed, projected, and actual output",
+    "quoted_support": "本年度实现营业收入33.88 亿元，比去年同期下降7.44%，实现归属于母公\n司股东的净利润11,232.19 万元，比去年同期下降52.56%。",
+    "numbers": [],
+    "entities": [
+      "齐峰新材料股份有限公司"
+    ],
+    "time_period": "2024",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "齐峰新材料股份有限公司"
+  },
+  {
+    "claim": "3.管理费用同比下降11.13%，主要是开机率同比提高。",
+    "stance": "neutral",
+    "stance_target": "China pulp paper operating capacity and oil demand exposure",
+    "evidence_type": "statistical",
+    "scope_conditions": "Company or provincial report; distinguish installed, projected, and actual output",
+    "quoted_support": "3.管理费用同比下降11.13%，主要是开机率同比提高。",
+    "numbers": [],
+    "entities": [
+      "齐峰新材料股份有限公司"
+    ],
+    "time_period": "2024",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "齐峰新材料股份有限公司"
+  }
+]

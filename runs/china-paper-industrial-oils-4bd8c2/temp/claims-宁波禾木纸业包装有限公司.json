@@ -1,0 +1,46 @@
+[
+  {
+    "claim": "Converting project not pulp paper mill",
+    "quoted_support": "C2231 纸和纸板容器制造",
+    "numbers": [],
+    "stance": "neutral",
+    "stance_target": "Capacity scope and operating status",
+    "evidence_type": "statistical",
+    "scope_conditions": "Dates, issuer scopes and project phases apply; converting excluded",
+    "entities": [],
+    "time_period": "as dated in source",
+    "region": "China except Coface global",
+    "confidence": "medium",
+    "source_note_id": "宁波禾木纸业包装有限公司"
+  },
+  {
+    "claim": "Lubricating oil annual0.17t",
+    "quoted_support": "润滑油170kg/桶\n0.17 t/a\n0.17t/a",
+    "numbers": [
+      "0.17t/a"
+    ],
+    "stance": "neutral",
+    "stance_target": "Capacity scope and operating status",
+    "evidence_type": "statistical",
+    "scope_conditions": "Dates, issuer scopes and project phases apply; converting excluded",
+    "entities": [],
+    "time_period": "as dated in source",
+    "region": "China except Coface global",
+    "confidence": "medium",
+    "source_note_id": "宁波禾木纸业包装有限公司"
+  },
+  {
+    "claim": "Lubricant only topup not replaced",
+    "quoted_support": "设备润滑\n保养使\n用，只添\n加不更换",
+    "numbers": [],
+    "stance": "neutral",
+    "stance_target": "Capacity scope and operating status",
+    "evidence_type": "statistical",
+    "scope_conditions": "Dates, issuer scopes and project phases apply; converting excluded",
+    "entities": [],
+    "time_period": "as dated in source",
+    "region": "China except Coface global",
+    "confidence": "medium",
+    "source_note_id": "宁波禾木纸业包装有限公司"
+  }
+]

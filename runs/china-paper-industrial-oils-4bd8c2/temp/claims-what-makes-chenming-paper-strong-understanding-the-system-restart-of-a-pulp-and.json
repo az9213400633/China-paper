@@ -1,0 +1,52 @@
+[
+  {
+    "claim": "Chenming five bases restartedMarch2026",
+    "quoted_support": "all five bases had fully resumed operations by March 13, 2026.",
+    "numbers": [
+      "13March2026"
+    ],
+    "stance": "neutral",
+    "stance_target": "Capacity scope and operating status",
+    "evidence_type": "statistical",
+    "scope_conditions": "Dates, issuer scopes and project phases apply; converting excluded",
+    "entities": [],
+    "time_period": "as dated in source",
+    "region": "China except Coface global",
+    "confidence": "medium",
+    "source_note_id": "what-makes-chenming-paper-strong-understanding-the-system-restart-of-a-pulp-and"
+  },
+  {
+    "claim": "Chenming paper sales fell4.47to1Mt2025",
+    "quoted_support": "Sales of machine-made paper declined from 4.47 million tonnes in 2024 to 1.00 million tonnes.",
+    "numbers": [
+      "4.47Mt",
+      "1.00Mt"
+    ],
+    "stance": "neutral",
+    "stance_target": "Capacity scope and operating status",
+    "evidence_type": "statistical",
+    "scope_conditions": "Dates, issuer scopes and project phases apply; converting excluded",
+    "entities": [],
+    "time_period": "as dated in source",
+    "region": "China except Coface global",
+    "confidence": "medium",
+    "source_note_id": "what-makes-chenming-paper-strong-understanding-the-system-restart-of-a-pulp-and"
+  },
+  {
+    "claim": "Chenming pulp capacity4.3Mtsecondary",
+    "quoted_support": "Pulp | 4.3 million tonnes of wood-pulp capacity · 87% self-sufficiency",
+    "numbers": [
+      "4.3Mt",
+      "87%"
+    ],
+    "stance": "neutral",
+    "stance_target": "Capacity scope and operating status",
+    "evidence_type": "statistical",
+    "scope_conditions": "Dates, issuer scopes and project phases apply; converting excluded",
+    "entities": [],
+    "time_period": "as dated in source",
+    "region": "China except Coface global",
+    "confidence": "medium",
+    "source_note_id": "what-makes-chenming-paper-strong-understanding-the-system-restart-of-a-pulp-and"
+  }
+]

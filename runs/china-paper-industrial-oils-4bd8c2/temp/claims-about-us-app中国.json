@@ -1,0 +1,55 @@
+[
+  {
+    "claim": "APP acquired all of Bohui in 2020.",
+    "stance": "neutral",
+    "stance_target": "China mill capacity geography and operational lubricant demand",
+    "evidence_type": "statistical",
+    "scope_conditions": "Undated corporate page; not audited current production",
+    "quoted_support": "In 2020, APP China successfully acquired a 100% stake in Shandong Bohui Paper Group Co., Ltd.",
+    "numbers": [
+      "2020",
+      "100%"
+    ],
+    "entities": [
+      "APP China"
+    ],
+    "time_period": "undated",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "about-us-app中国"
+  },
+  {
+    "claim": "APP China includes pulp, paper, forestry and tissue.",
+    "stance": "neutral",
+    "stance_target": "China mill capacity geography and operational lubricant demand",
+    "evidence_type": "statistical",
+    "scope_conditions": "Undated corporate page; not audited current production",
+    "quoted_support": "APP China has Forestry, Pulp, Paper, Tissue business unit and so on.",
+    "numbers": [],
+    "entities": [
+      "APP China"
+    ],
+    "time_period": "undated",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "about-us-app中国"
+  },
+  {
+    "claim": "APP China investment is concentrated in two delta regions.",
+    "stance": "neutral",
+    "stance_target": "China mill capacity geography and operational lubricant demand",
+    "evidence_type": "statistical",
+    "scope_conditions": "Undated corporate page; not audited current production",
+    "quoted_support": "Since 1992, APP has focused its investments in the Yangtze River Delta and Pearl River Delta regions in China, where it has taken the global lead in papermaking technology through business units including Gold Hongye, Gold East, Ningbo Asia, Hainan Jinhai, and Guangxi Jingui.",
+    "numbers": [
+      "1992"
+    ],
+    "entities": [
+      "APP China"
+    ],
+    "time_period": "undated",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "about-us-app中国"
+  }
+]

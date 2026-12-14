@@ -1,0 +1,47 @@
+[
+  {
+    "claim": "Multifunction paper oil",
+    "quoted_support": "a multi-functional paper machine oil for use in wet end, dry end, press sections and calender circulation oil systems.",
+    "numbers": [],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "mobil-dte-pm-excel"
+  },
+  {
+    "claim": "Suitable Voith Valmet applications",
+    "quoted_support": "including in Voith and Metso (Valmet) paper machines",
+    "numbers": [],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "mobil-dte-pm-excel"
+  },
+  {
+    "claim": "Grades150220",
+    "quoted_support": "ISO VG 150\nISO VG 220",
+    "numbers": [
+      "150",
+      "220"
+    ],
+    "stance": "neutral",
+    "stance_target": "Annual purchases differ from equipment inventory",
+    "evidence_type": "empirical",
+    "scope_conditions": "Single vendor case or specification; not representative Chinese industry intensity",
+    "entities": [],
+    "time_period": "as dated in note",
+    "region": "Global/vendor cases outside China except marked",
+    "confidence": "medium",
+    "source_note_id": "mobil-dte-pm-excel"
+  }
+]

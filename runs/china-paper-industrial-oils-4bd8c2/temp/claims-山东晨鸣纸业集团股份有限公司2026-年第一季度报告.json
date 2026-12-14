@@ -1,0 +1,64 @@
+[
+  {
+    "claim": "Q12026primary verifies full work restart",
+    "quoted_support": "报告期内全面复工复产，机制纸销量增加",
+    "numbers": [],
+    "stance": "neutral",
+    "stance_target": "Capacity scope and operating status",
+    "evidence_type": "statistical",
+    "scope_conditions": "Dates, issuer scopes and project phases apply; converting excluded",
+    "entities": [],
+    "time_period": "Q12026",
+    "region": "China except Coface global",
+    "confidence": "medium",
+    "source_note_id": "山东晨鸣纸业集团股份有限公司2026-年第一季度报告"
+  },
+  {
+    "claim": "Q12026revenueRMB2.981bn",
+    "quoted_support": "2,981,106,295.86",
+    "numbers": [
+      "2981106295.86RMB"
+    ],
+    "stance": "neutral",
+    "stance_target": "Capacity scope and operating status",
+    "evidence_type": "statistical",
+    "scope_conditions": "Dates, issuer scopes and project phases apply; converting excluded",
+    "entities": [],
+    "time_period": "Q12026",
+    "region": "China except Coface global",
+    "confidence": "medium",
+    "source_note_id": "山东晨鸣纸业集团股份有限公司2026-年第一季度报告"
+  },
+  {
+    "claim": "Q12026attributable loss512m",
+    "quoted_support": "-512,471,075.82",
+    "numbers": [
+      "-512471075.82RMB"
+    ],
+    "stance": "neutral",
+    "stance_target": "Capacity scope and operating status",
+    "evidence_type": "statistical",
+    "scope_conditions": "Dates, issuer scopes and project phases apply; converting excluded",
+    "entities": [],
+    "time_period": "Q12026",
+    "region": "China except Coface global",
+    "confidence": "medium",
+    "source_note_id": "山东晨鸣纸业集团股份有限公司2026-年第一季度报告"
+  },
+  {
+    "claim": "Cashflow25.641m",
+    "quoted_support": "25,641,488.50",
+    "numbers": [
+      "25641488.50RMB"
+    ],
+    "stance": "neutral",
+    "stance_target": "Capacity scope and operating status",
+    "evidence_type": "statistical",
+    "scope_conditions": "Dates, issuer scopes and project phases apply; converting excluded",
+    "entities": [],
+    "time_period": "Q12026",
+    "region": "China except Coface global",
+    "confidence": "medium",
+    "source_note_id": "山东晨鸣纸业集团股份有限公司2026-年第一季度报告"
+  }
+]

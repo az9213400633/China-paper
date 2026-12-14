@@ -1,0 +1,34 @@
+[
+  {
+    "claim": "Product-specific test performance cannot directly determine oil renewal.",
+    "stance": "neutral",
+    "stance_target": "Annual oil demand must distinguish inventory, service interval, leakage, filters, grease and fuel",
+    "evidence_type": "anecdotal",
+    "scope_conditions": "Manufacturer-specific examples or laboratory data, not China-wide annual intensity",
+    "quoted_support": "They are also suitable for use in gear applications not requiring\nextreme pressure additive chemistry1.",
+    "numbers": [],
+    "entities": [
+      "shell-ecosafe-s3-du"
+    ],
+    "time_period": "source-specific",
+    "region": "global/not China-specific",
+    "confidence": "medium",
+    "source_note_id": "shell-ecosafe-s3-du"
+  },
+  {
+    "claim": "ISO viscosity grade ISO 3448 100 150 220",
+    "stance": "neutral",
+    "stance_target": "Annual oil demand must distinguish inventory, service interval, leakage, filters, grease and fuel",
+    "evidence_type": "anecdotal",
+    "scope_conditions": "Manufacturer-specific examples or laboratory data, not China-wide annual intensity",
+    "quoted_support": "ISO viscosity grade\nISO 3448\n100\n150\n220",
+    "numbers": [],
+    "entities": [
+      "shell-ecosafe-s3-du"
+    ],
+    "time_period": "source-specific",
+    "region": "global/not China-specific",
+    "confidence": "medium",
+    "source_note_id": "shell-ecosafe-s3-du"
+  }
+]

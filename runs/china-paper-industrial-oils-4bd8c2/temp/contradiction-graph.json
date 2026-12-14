@@ -1,0 +1,159 @@
+[
+    {
+        "cluster_id":  "annual-oil-renewal",
+        "fight":  "Does greater installed paper capacity imply proportional annual fresh-oil purchases?",
+        "side_a":  {
+                       "position":  "Large machines hold 25-65kL circulating oil; older machines may lose300L/week.",
+                       "claims":  [
+                                      "Large machines hold 25?65kL circulating oil; older machines may lose300L/week."
+                                  ],
+                       "sources":  [
+                                       "t-r-i-b-o-l-o-g-y-l-u-b-r-i-c-at-i-o-n-t-e-c-h-n-o-l-o-g-y"
+                                   ]
+                   },
+        "side_b":  {
+                       "position":  "Selected vendor machines use original fill10-18years with5%annual top-up; filtration prolongs life.",
+                       "claims":  [
+                                      "Selected vendor machines use original fill10?18years with5%annual top-up; filtration prolongs life."
+                                  ],
+                       "sources":  [
+                                       "efficient-lubricant",
+                                       "read-our-winning-case-studies-shell-global"
+                                   ]
+                   },
+        "evidence_quality_delta":  "Historical engineering versus selected vendor empirical cases; both nonrepresentative. Demand must model inventory/interval/losses separately.",
+        "scope_overlap":  "Different machines and maintenance regimes; true decision tension over transferability, not contradiction of identical population.",
+        "decision_relevance":  "high"
+    },
+    {
+        "cluster_id":  "national-output-scope",
+        "fight":  "Which paper output denominator is appropriate?",
+        "side_a":  {
+                       "position":  "CPA2025 141.35Mt.",
+                       "claims":  [
+                                      "CPA2025 141.35Mt."
+                                  ],
+                       "sources":  [
+                                       "中国造纸工业2025-年度报告"
+                                   ]
+                   },
+        "side_b":  {
+                       "position":  "NBS164.054Mt reported in Sun issuer report.",
+                       "claims":  [
+                                      "NBS164.054Mt reported in Sun issuer report."
+                                  ],
+                       "sources":  [
+                                       "2025-年年度报告全文"
+                                   ]
+                   },
+        "evidence_quality_delta":  "Scope comparability outranks raw magnitude; neither series is automatically wrong.",
+        "scope_overlap":  "Same period and broadly similar product name, unresolved statistical scope; never average or mix provincial denominators.",
+        "decision_relevance":  "high"
+    },
+    {
+        "cluster_id":  "provincial-series",
+        "fight":  "Which regional totals can be aggregated?",
+        "side_a":  {
+                       "position":  "CPA2025 Guangdong20.8Mt/Fujian9.39Mt.",
+                       "claims":  [
+                                      "CPA2025 Guangdong20.8Mt/Fujian9.39Mt."
+                                  ],
+                       "sources":  [
+                                       "中国造纸工业2025-年度报告"
+                                   ]
+                   },
+        "side_b":  {
+                       "position":  "Regional2025 Guangdong23.8523Mt/Fujian11.6656Mt; Zhejiang2024 also divergent.",
+                       "claims":  [
+                                      "Regional2025 Guangdong23.8523Mt/Fujian11.6656Mt; Zhejiang2024 also divergent."
+                                  ],
+                       "sources":  [
+                                       "2025-年广东省造纸行业运行情况",
+                                       "2025年福建省造纸行业产销运行概况-纸业观察网-资讯中心",
+                                       "浙江省造纸行业2024年运行报告-纸业观察网-资讯中心"
+                                   ]
+                   },
+        "evidence_quality_delta":  "Scope comparability outranks raw magnitude; neither series is automatically wrong.",
+        "scope_overlap":  "Different statistical series; apparent numerical disagreement not same scope. National provincial allocation must stay CPA-consistent.",
+        "decision_relevance":  "high"
+    },
+    {
+        "cluster_id":  "chenming-time-status",
+        "fight":  "Do2025shutdowns describe current2026demand?",
+        "side_a":  {
+                       "position":  "Chenming2025output1.09Mt; Zhanjiang idle all2025.",
+                       "claims":  [
+                                      "Chenming2025output1.09Mt; Zhanjiang idle all2025."
+                                  ],
+                       "sources":  [
+                                       "山东晨鸣纸业集团股份有限公司2025-年年度报告全文"
+                                   ]
+                   },
+        "side_b":  {
+                       "position":  "Full restart by13March2026; Q12026 confirms resumed production.",
+                       "claims":  [
+                                      "Full restart by13March2026; Q12026 confirms resumed production."
+                                  ],
+                       "sources":  [
+                                       "山东晨鸣纸业集团股份有限公司2026-年第一季度报告",
+                                       "source-analysis-chenming-fy2025-operations-and-restart"
+                                   ]
+                   },
+        "evidence_quality_delta":  "Primary issuer evidence supports both periods; restart is not verified full utilization.",
+        "scope_overlap":  "Temporal reconciliation: both true; separate base-year actual and2026run-rate.",
+        "decision_relevance":  "high"
+    },
+    {
+        "cluster_id":  "capacity-ceiling",
+        "fight":  "Can output/nameplate define utilization consistently?",
+        "side_a":  {
+                       "position":  "Wuzhou Hubei packaging design0.98Mt/y.",
+                       "claims":  [
+                                      "Wuzhou Hubei packaging design0.98Mt/y."
+                                  ],
+                       "sources":  [
+                                       "五洲特种纸业集团股份有限公司2025-年年度报告"
+                                   ]
+                   },
+        "side_b":  {
+                       "position":  "Annual industrial-packaging output1.084801Mt.",
+                       "claims":  [
+                                      "Annual industrial-packaging output1.084801Mt."
+                                  ],
+                       "sources":  [
+                                       "五洲特种纸业集团股份有限公司2025-年年度报告-2"
+                                   ]
+                   },
+        "evidence_quality_delta":  "Scope comparability outranks raw magnitude; neither series is automatically wrong.",
+        "scope_overlap":  "Same issuer duplicate report, segment/time/capacity definition mismatch; requires reconciliation, not independent evidence disagreement.",
+        "decision_relevance":  "high"
+    },
+    {
+        "cluster_id":  "counts-and-perimeter",
+        "fight":  "Can enterprise and global mill counts proxy mainland physical mills?",
+        "side_a":  {
+                       "position":  "CPA~2600producer enterprises; Shanying8global mills.",
+                       "claims":  [
+                                      "CPA~2600producer enterprises; Shanying8global mills."
+                                  ],
+                       "sources":  [
+                                       "中国造纸工业2025-年度报告",
+                                       "shanying-international"
+                                   ]
+                   },
+        "side_b":  {
+                       "position":  "Fujian535firms include417products firms; Shanying61packagingplants; global includesUS.",
+                       "claims":  [
+                                      "Fujian535firms include417products firms; Shanying61packagingplants; global includesUS."
+                                  ],
+                       "sources":  [
+                                       "2025年福建省造纸行业产销运行概况-纸业观察网-资讯中心",
+                                       "shanying-international-2",
+                                       "shanying-international-5"
+                                   ]
+                   },
+        "evidence_quality_delta":  "Scope comparability outranks raw magnitude; neither series is automatically wrong.",
+        "scope_overlap":  "Entity/perimeter mismatch; resolve at physical site and production activity level.",
+        "decision_relevance":  "high"
+    }
+]

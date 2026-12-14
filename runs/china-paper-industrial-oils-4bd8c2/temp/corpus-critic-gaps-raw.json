@@ -1,0 +1,69 @@
+{
+  "gaps": [
+    {
+      "id": "cc-1",
+      "type": "overturning",
+      "target_position": "Conditional national circulation demand of 2.49/4.15/13.10 kt/year, especially the assumed 0.30 Mt annual output and 40,000 L inventory per machine-equivalent.",
+      "search_queries": [
+        "中国造纸协会 2025 纸机 数量 生活用纸 纸板 特种纸 生产线",
+        "造纸机 润滑站 油箱 容积 技术协议 生活用纸 包装纸",
+        "中国 造纸装备 调查 在役 纸机 产能 台数 2025"
+      ],
+      "source_type": "industry",
+      "priority": "critical",
+      "rationale": "Original STLE/Afton text supports historical Voith wet/dry fills of 20,000 L each but supplies no China fleet weights or associated 0.30 Mt output. Original Taicang and Chongqing operator pages confirm multiple machines per site and different capacity/machine ratios; those are design capacities, not measured output. A segment fleet survey plus Chinese OEM lubrication-station specifications could shift national inventory by multiples before renewal uncertainty is considered. Strengthening evidence would be several matched machine type, output/capacity and working-fill records, allowing segment-weighted scenarios even without an exhaustive census. Vault searches for 纸机 台数 油箱 and 台数 纸机 found no national fleet inventory; tissue EIA hits concern a single site and maximum storage, not working circulation fills. Do not treat successful retrieval as automatically validating national representativeness."
+    },
+    {
+      "id": "cc-2",
+      "type": "strengthening",
+      "target_position": "Whole-mill oil potential can be estimated by adding auxiliary equipment blocks, but the current 1.4–4.8 kL/site illustrations have assumed inventories and no national site weighting.",
+      "search_queries": [
+        "华中山鹰 热电 汽轮机 油箱 润滑油 容积 液压站",
+        "青山纸业 热电厂 润滑油站 油箱 容积 技术 招标",
+        "造纸项目 设备一览表 液压站 空压机 汽轮机 润滑油 用量"
+      ],
+      "source_type": "industry",
+      "priority": "critical",
+      "rationale": "Sinopec original supports condition-dependent turbine replacement, not the assumed 10,000 L fill or 2% makeup. The original STLE source explicitly identifies a third calender lubrication system in addition to the 20,000+20,000 L wet/dry systems and notes hydraulic roll oil can also lubricate gears: omission and double counting must both be tested. Seek a named whole-site equipment schedule and lubrication register covering calender, hydraulics, independent drives, compressors and actual turbine ownership. This would replace numerical assumptions and establish machine/site ratios; multiplying a per-site package by 471 hypothetical machines otherwise has no defensible boundary. A large actual utility register could overturn the implied modest auxiliary addition. Existing integration disclosures establish asset presence but do not close this inventory gap; vault search 液压油 油箱 容积 returned no matching source."
+    },
+    {
+      "id": "cc-3",
+      "type": "overturning",
+      "target_position": "Paper-machine circulation plus paper-site auxiliaries adequately expresses the national opportunity once an unspecified standalone-pulp term is appended.",
+      "search_queries": [
+        "亚太森博 山东 日照 制浆 润滑油 年用量 环评",
+        "海南金海浆纸 制浆 设备 润滑油 液压油 汽轮机 年用量",
+        "中国 商品浆 工厂 名单 产能 2025 排污许可证 制浆"
+      ],
+      "source_type": "government",
+      "priority": "high",
+      "rationale": "The user includes pulp and paper enterprises. A paper-output-normalized model misses standalone market-pulp equipment entirely, and chemical pulping, mechanical pulping and recovery utilities cannot be inferred by adding pulp tonnes to paper tonnes. Obtain at least one large pulp-focused site's EIA/acceptance equipment and fresh-input tables, verify whether it also has paper production, and identify separate purchasing boundaries. A material standalone-pulp oil balance could change both total potential and regional priorities. Strengthening evidence is a dated pulp-site roster with process and operating capacity, plus equipment-based oil scenarios for those sites. Existing corpus search standalone pulp lubricant inventory returned interim methodological discussion rather than a source balance; 木浆厂 海南金海 亚太森博 returned no matching note. Do not assume the named leads are standalone until their actual boundaries are verified."
+    },
+    {
+      "id": "cc-4",
+      "type": "independent-verification",
+      "target_position": "The 25 geographic account clusters are a robust starting roster, while national producing-enterprise counts cannot be translated into physical mills.",
+      "search_queries": [
+        "全国排污许可证 管理信息平台 造纸 生产地址 机制纸 制浆 企业名单",
+        "山鹰 安徽 马鞍山 宿州 三个造纸基地 排污许可证 生产地址",
+        "太阳纸业 兖州 颜店 邹城 排污许可证 生产地址 纸机"
+      ],
+      "source_type": "government",
+      "priority": "high",
+      "rationale": "Original Nine Dragons Taicang and Chongqing pages support city/base-level manufacturing capacity and machine counts; they do not prove street-level establishment boundaries, same-date operation, or national coverage. Operator pages are one issuer family and cannot independently verify their own roster. A bounded permit/address crosswalk for the unresolved Sun/Shanying clusters could reveal several establishments per base, duplicate buyers or inactive permits and materially alter site-level auxiliary scaling. Strengthening evidence is a regulator's permit list with production addresses, activity codes and status, preserving legal entities separately from physical sites. This requests a small falsifiable crosswalk, not another unbounded national census. Vault search 排污许可证 地址 returned no matching record."
+    },
+    {
+      "id": "cc-5",
+      "type": "overturning",
+      "target_position": "No accessible matched mill-year oil-input/output evidence currently anchors the conditional model; regional effective oil intensity remains unmeasured.",
+      "search_queries": [
+        "南通大豫纸业 2025 排污许可证 执行报告 实际产量 润滑油",
+        "青山纸业 润滑油 年度 框架采购 数量 2025 2026",
+        "重庆 特种纸 2025 润滑油 2.5 环境影响报告 P020250724624613282308"
+      ],
+      "source_type": "government",
+      "priority": "high",
+      "rationale": "The original Qingshan 2012GY094 tender confirms kilogram quantities, including 13,600 kg dryer oil, but supplies no annual delivery period and includes mobile-engine oil. Repeating that lot cannot validate annual demand. Instead seek a modern annual framework schedule or matched actual-production disclosure for the already located Dayu annual-input declaration, and recover the previously timed-out Chongqing EIA at https://sthjj.cq.gov.cn/zwgk_249/zfxxgkzl/fdzdgknr/hjyxpj/pzgcxx/sljsxmhpxxgg/202507/P020250724624613282308.pdf. These are concrete extensions of existing evidence rather than another generic consumption-coefficient search. Even one correctly bounded mill-year would test scenario plausibility locally; three diverse sites could begin segment checks but would still not constitute a representative national panel. A low or high measured whole-mill coefficient could overturn the model's assumed magnitude or regional ordering. Do not require empirical calibration before publishing explicitly assumed potential estimates."
+    }
+  ]
+}

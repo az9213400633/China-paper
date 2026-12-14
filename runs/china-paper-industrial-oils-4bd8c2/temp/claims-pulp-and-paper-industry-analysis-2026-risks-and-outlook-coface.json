@@ -1,0 +1,44 @@
+[
+  {
+    "claim": "Packaging cyclical",
+    "quoted_support": "Packaging paper: highly sensitive to economic and trade cycles",
+    "numbers": [],
+    "stance": "neutral",
+    "stance_target": "Capacity scope and operating status",
+    "evidence_type": "statistical",
+    "scope_conditions": "Dates, issuer scopes and project phases apply; converting excluded",
+    "entities": [],
+    "time_period": "as dated in source",
+    "region": "China except Coface global",
+    "confidence": "medium",
+    "source_note_id": "pulp-and-paper-industry-analysis-2026-risks-and-outlook-coface"
+  },
+  {
+    "claim": "Graphic paper secular decline",
+    "quoted_support": "Graphic paper: secular decline in demand for newsprint, office printing and writing paper",
+    "numbers": [],
+    "stance": "neutral",
+    "stance_target": "Capacity scope and operating status",
+    "evidence_type": "statistical",
+    "scope_conditions": "Dates, issuer scopes and project phases apply; converting excluded",
+    "entities": [],
+    "time_period": "as dated in source",
+    "region": "China except Coface global",
+    "confidence": "medium",
+    "source_note_id": "pulp-and-paper-industry-analysis-2026-risks-and-outlook-coface"
+  },
+  {
+    "claim": "Tissue resilient",
+    "quoted_support": "Sanitary paper goods: a growing and resilient segment",
+    "numbers": [],
+    "stance": "neutral",
+    "stance_target": "Capacity scope and operating status",
+    "evidence_type": "statistical",
+    "scope_conditions": "Dates, issuer scopes and project phases apply; converting excluded",
+    "entities": [],
+    "time_period": "as dated in source",
+    "region": "China except Coface global",
+    "confidence": "medium",
+    "source_note_id": "pulp-and-paper-industry-analysis-2026-risks-and-outlook-coface"
+  }
+]

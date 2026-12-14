@@ -1,0 +1,50 @@
+[
+  {
+    "claim": "  * 目前备有300万吨造纸年产能及195万吨木浆年产能",
+    "stance": "neutral",
+    "stance_target": "China mill count, production, capacity and regional concentration",
+    "evidence_type": "statistical",
+    "scope_conditions": "Company nameplate or provincial above-scale series; do not mix with CPA series",
+    "quoted_support": "  * 目前备有300万吨造纸年产能及195万吨木浆年产能",
+    "numbers": [],
+    "entities": [
+      "湖北基地-玖龙纸业控股有限公司"
+    ],
+    "time_period": "undated",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "湖北基地-玖龙纸业控股有限公司"
+  },
+  {
+    "claim": "  * 木纤维设计年产能为21万吨",
+    "stance": "neutral",
+    "stance_target": "China mill count, production, capacity and regional concentration",
+    "evidence_type": "statistical",
+    "scope_conditions": "Company nameplate or provincial above-scale series; do not mix with CPA series",
+    "quoted_support": "  * 木纤维设计年产能为21万吨",
+    "numbers": [],
+    "entities": [
+      "湖北基地-玖龙纸业控股有限公司"
+    ],
+    "time_period": "undated",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "湖北基地-玖龙纸业控股有限公司"
+  },
+  {
+    "claim": "  * 生产牛卡纸、文化用纸及白卡纸",
+    "stance": "neutral",
+    "stance_target": "China mill count, production, capacity and regional concentration",
+    "evidence_type": "statistical",
+    "scope_conditions": "Company nameplate or provincial above-scale series; do not mix with CPA series",
+    "quoted_support": "  * 生产牛卡纸、文化用纸及白卡纸",
+    "numbers": [],
+    "entities": [
+      "湖北基地-玖龙纸业控股有限公司"
+    ],
+    "time_period": "undated",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "湖北基地-玖龙纸业控股有限公司"
+  }
+]

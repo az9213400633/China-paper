@@ -1,0 +1,57 @@
+[
+  {
+    "claim": "FY2026 group sales24.5Mt",
+    "quoted_support": "During the Year, the sales volume of the Group amounted to 24.5 million tonnes, representing an increase of 14.0%",
+    "numbers": [
+      "24.5 million tonnes",
+      "14.0%"
+    ],
+    "stance": "neutral",
+    "stance_target": "Physical mill capacity and geography",
+    "evidence_type": "statistical",
+    "scope_conditions": "Company website snapshot; group includes overseas except Dongguan-specific data",
+    "entities": [
+      "Nine Dragons"
+    ],
+    "time_period": "FY2026/current December2026 snapshot",
+    "region": "China or global group as stated",
+    "confidence": "high",
+    "source_note_id": "chairladys-report-nine-dragons-paper-holdings-limited"
+  },
+  {
+    "claim": "Current woodpulp design capacity over5.4Mt",
+    "quoted_support": "increasing the Group’s current annual design capacity of wood pulp to over 5.4 million tonnes.",
+    "numbers": [
+      "5.4 million tonnes"
+    ],
+    "stance": "neutral",
+    "stance_target": "Physical mill capacity and geography",
+    "evidence_type": "statistical",
+    "scope_conditions": "Company website snapshot; group includes overseas except Dongguan-specific data",
+    "entities": [
+      "Nine Dragons"
+    ],
+    "time_period": "FY2026/current December2026 snapshot",
+    "region": "China or global group as stated",
+    "confidence": "high",
+    "source_note_id": "chairladys-report-nine-dragons-paper-holdings-limited"
+  },
+  {
+    "claim": "Future planned pulp capacity>8.5Mt not commissioned",
+    "quoted_support": "it is expected that the Group’s total annual design capacity for wood pulp will exceed 8.5 million tpa.",
+    "numbers": [
+      "8.5 million tpa"
+    ],
+    "stance": "neutral",
+    "stance_target": "Physical mill capacity and geography",
+    "evidence_type": "statistical",
+    "scope_conditions": "Company website snapshot; group includes overseas except Dongguan-specific data",
+    "entities": [
+      "Nine Dragons"
+    ],
+    "time_period": "FY2026/current December2026 snapshot",
+    "region": "China or global group as stated",
+    "confidence": "high",
+    "source_note_id": "chairladys-report-nine-dragons-paper-holdings-limited"
+  }
+]

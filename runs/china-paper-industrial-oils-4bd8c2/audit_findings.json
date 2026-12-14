@@ -1,0 +1,12 @@
+[
+    {
+        "critical_findings_applied":  1,
+        "run_id":  "2026-12-05T05:47:56.6651721Z",
+        "final_word_count":  4579,
+        "polish_escalations":  0,
+        "critical_findings_skipped":  0,
+        "mode":  "hyperresearch-v8",
+        "loci_count":  4,
+        "polish_char_delta":  -294
+    }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "claim": "Shell offers a cross-mill portfolio.",
+    "stance": "neutral",
+    "stance_target": "Annual oil demand must distinguish inventory, service interval, leakage, filters, grease and fuel",
+    "evidence_type": "anecdotal",
+    "scope_conditions": "Manufacturer-specific examples or laboratory data, not China-wide annual intensity",
+    "quoted_support": "Shell offers custom products and services for paper and pulp manufacturers with varying and demanding equipment, such as woodyards, pulp mills, bleach plants and more. Our products cover greases, oils and fluids to help your machines remain unstoppable.",
+    "numbers": [],
+    "entities": [
+      "lubricants-for-pulp-and-paper-manufacturing-business"
+    ],
+    "time_period": "source-specific",
+    "region": "global/not China-specific",
+    "confidence": "medium",
+    "source_note_id": "lubricants-for-pulp-and-paper-manufacturing-business"
+  }
+]

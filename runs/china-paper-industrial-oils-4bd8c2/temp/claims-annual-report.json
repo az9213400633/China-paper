@@ -1,0 +1,41 @@
+[
+  {
+    "claim": "Chenming Zhanjiang remained idle all 2025.",
+    "stance": "neutral",
+    "stance_target": "China mill capacity geography and operational lubricant demand",
+    "evidence_type": "statistical",
+    "scope_conditions": "2025 company-specific disclosures",
+    "quoted_support": "During the reporting period, the Company’s Huanggang production base was in normal operation, while the \nproduction bases in Shouguang, Jiangxi and Jilin were largely inactive during the first three quarters of 2025, and the \nZhanjiang production base remained idle throughout the year.",
+    "numbers": [
+      "2025"
+    ],
+    "entities": [
+      "Chenming"
+    ],
+    "time_period": "2025",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "annual-report"
+  },
+  {
+    "claim": "Chenming completed 1.09 Mt production in 2025.",
+    "stance": "neutral",
+    "stance_target": "China mill capacity geography and operational lubricant demand",
+    "evidence_type": "statistical",
+    "scope_conditions": "2025 company-specific disclosures",
+    "quoted_support": "During the reporting period, the Company completed machine-made paper \nproduction of 1.09 million tonnes and sales volume of 1.00 million tonnes, and realised revenue of RMB6,187 million \nand net profit attributable to shareholders of the Company of a loss of RMB8,296 million.",
+    "numbers": [
+      "1.09 million tonnes",
+      "1.00 million tonnes",
+      "RMB6,187 million",
+      "RMB8,296 million"
+    ],
+    "entities": [
+      "Chenming"
+    ],
+    "time_period": "2025",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "annual-report"
+  }
+]

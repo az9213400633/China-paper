@@ -1,0 +1,50 @@
+[
+  {
+    "claim": "道达尔能源MISOLA MAP SH无灰合成纸机循环油：适用于各类造纸设备烘干部和压光机润滑",
+    "stance": "neutral",
+    "stance_target": "Pulp paper mill oil types and application",
+    "evidence_type": "expert-opinion",
+    "scope_conditions": "Product mix only, no annual demand volume",
+    "quoted_support": "道达尔能源MISOLA MAP SH无灰合成纸机循环油：适用于各类造纸设备烘干部和压光机润滑",
+    "numbers": [],
+    "entities": [
+      "造纸行业-道达尔润滑油官方网站"
+    ],
+    "time_period": "undated",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "造纸行业-道达尔润滑油官方网站"
+  },
+  {
+    "claim": "道达尔能源针对造纸行业设备工况要求，研发提供无灰型抗磨液压油道达尔能源AZOLLA AF 100/AZOLLA AF 150: 适用于造纸机靴压以及压光机设备的液压传动。",
+    "stance": "neutral",
+    "stance_target": "Pulp paper mill oil types and application",
+    "evidence_type": "expert-opinion",
+    "scope_conditions": "Product mix only, no annual demand volume",
+    "quoted_support": "道达尔能源针对造纸行业设备工况要求，研发提供无灰型抗磨液压油道达尔能源AZOLLA AF 100/AZOLLA AF 150: 适用于造纸机靴压以及压光机设备的液压传动。",
+    "numbers": [],
+    "entities": [
+      "造纸行业-道达尔润滑油官方网站"
+    ],
+    "time_period": "undated",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "造纸行业-道达尔润滑油官方网站"
+  },
+  {
+    "claim": "| 集中循环润滑系统  | 高温/潮湿/高负载（齿轮）/灰尘  | MISOLA ASC/MISOLA MAP/MISOLA MAP SH  |",
+    "stance": "neutral",
+    "stance_target": "Pulp paper mill oil types and application",
+    "evidence_type": "expert-opinion",
+    "scope_conditions": "Product mix only, no annual demand volume",
+    "quoted_support": "| 集中循环润滑系统  | 高温/潮湿/高负载（齿轮）/灰尘  | MISOLA ASC/MISOLA MAP/MISOLA MAP SH  |",
+    "numbers": [],
+    "entities": [
+      "造纸行业-道达尔润滑油官方网站"
+    ],
+    "time_period": "undated",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "造纸行业-道达尔润滑油官方网站"
+  }
+]

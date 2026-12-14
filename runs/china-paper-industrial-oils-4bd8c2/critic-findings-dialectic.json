@@ -1,0 +1,26 @@
+{
+  "critic_type": "dialectic",
+  "findings": [
+    {
+      "severity": "minor",
+      "location": "V.A. Баланс и границы расчета — «D = I × (r + f/T)»; V.D. scenario totals",
+      "issue": "The report does not carry forward the interim's distinction between long-run annualized drain demand and actual purchases in a particular calendar year, although the cited long-service cases can have no complete drain within a multi-year observation window.",
+      "evidence": "interim-report-capacity-growth-versus-oil-renewal, sections Transparent oil balance and Low/base/high circulation-only scenarios; efficient-lubricant",
+      "recommendation": "Insert a short qualification that I/T is a long-run annualization assuming replacement cycles are spread across the fleet; a specific mill buys a full replacement batch in its drain year and may buy only makeup in other years. Retain the scenario calculation, but distinguish this annualization from a calendar-year purchasing forecast, especially for restarted or newly commissioned sites."
+    },
+    {
+      "severity": "minor",
+      "location": "V.E. Региональная разбивка и чувствительность — «Увеличение каждой принятой заправки БДМ на 1 000 л»",
+      "issue": "The sensitivity discussion emphasizes drain intervals while leaving the equally consequential stock-reduction alternative established by SKF qualitative, despite the entire national inventory being assumed.",
+      "evidence": "improved-lubrication-in-paper-machines-evolution: total system oil can be reduced 30–50%, separately from the named tank reduction from 8 to 3 m³; interim-report-capacity-growth-versus-oil-renewal, Inventory/output sensitivity",
+      "recommendation": "Add one coherent inventory sensitivity alongside the existing maintenance sensitivity: halving the modeled main PM circulation inventory at unchanged fractional makeup and drain intervals halves that block's base demand from 11.175 to 5.5875 million L/year and reduces the whole-model base from 16.781 to about 11.194 million L/year. Label it a conditional sensitivity motivated by SKF's design mechanism, not a measured China adoption scenario; specify that fixed absolute leaks would not automatically halve."
+    },
+    {
+      "severity": "minor",
+      "location": "V.D. Короткие и длительные интервалы — «SKF описывает возможность 5–10 лет» and turbine row «T=20/10/5»",
+      "issue": "Long drain intervals are presented as scenario inputs without the condition-dependent boundaries that the original SKF and Sinopec evidence makes central to their applicability.",
+      "evidence": "improved-lubrication-in-paper-machines-evolution: dewatering, deaeration and low water content underpin the named 5–10-year interval; 中国石化润滑油公司长城润滑油中国品牌润滑油: condition-based turbine-oil judgment and selected seventeen-year service example; interim-report-whole-mill-oil-balance-and-integration",
+      "recommendation": "Add a sentence explaining that long-life cases depend on actual oil condition, contamination control and equipment compatibility, and cite the Sinopec note for the turbine mechanism. Keep 20/10/5 years explicitly assumed and distinguish the selected seventeen-year example from a Chinese paper-industry service-life distribution; do not reproduce the historical standards as current requirements."
+    }
+  ]
+}

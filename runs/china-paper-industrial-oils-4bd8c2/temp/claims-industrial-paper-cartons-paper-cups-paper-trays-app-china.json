@@ -1,0 +1,50 @@
+[
+  {
+    "claim": "The company currently has a registered capital of RMB 1.34 billion, two production bases in Shandong and Jiangsu.",
+    "stance": "neutral",
+    "stance_target": "China mill capacity geography",
+    "evidence_type": "statistical",
+    "scope_conditions": "Undated corporate profile; verify operating status in filings",
+    "quoted_support": "The company currently has a registered capital of RMB 1.34 billion, two production bases in Shandong and Jiangsu.",
+    "numbers": [],
+    "entities": [
+      "industrial-paper-cartons-paper-cups-paper-trays-app-china"
+    ],
+    "time_period": "undated",
+    "region": "China",
+    "confidence": "medium",
+    "source_note_id": "industrial-paper-cartons-paper-cups-paper-trays-app-china"
+  },
+  {
+    "claim": "Ningbo Asia Pulp & Paper is equipped with two large modern paper machines, the world's most complete QCS quality control system, and the world's leading DCS automation control system.",
+    "stance": "neutral",
+    "stance_target": "China mill capacity geography",
+    "evidence_type": "statistical",
+    "scope_conditions": "Undated corporate profile; verify operating status in filings",
+    "quoted_support": "Ningbo Asia Pulp & Paper is equipped with two large modern paper machines, the world's most complete QCS quality control system, and the world's leading DCS automation control system.",
+    "numbers": [],
+    "entities": [
+      "industrial-paper-cartons-paper-cups-paper-trays-app-china"
+    ],
+    "time_period": "undated",
+    "region": "China",
+    "confidence": "medium",
+    "source_note_id": "industrial-paper-cartons-paper-cups-paper-trays-app-china"
+  },
+  {
+    "claim": "In July 2021, Ningbo Asia Pulp & Paper's new chemimechanical pulp production line with an annual output of 300,000 tons was officially put into operation and successfully produced pulp.",
+    "stance": "neutral",
+    "stance_target": "China mill capacity geography",
+    "evidence_type": "statistical",
+    "scope_conditions": "Undated corporate profile; verify operating status in filings",
+    "quoted_support": "In July 2021, Ningbo Asia Pulp & Paper's new chemimechanical pulp production line with an annual output of 300,000 tons was officially put into operation and successfully produced pulp.",
+    "numbers": [],
+    "entities": [
+      "industrial-paper-cartons-paper-cups-paper-trays-app-china"
+    ],
+    "time_period": "undated",
+    "region": "China",
+    "confidence": "medium",
+    "source_note_id": "industrial-paper-cartons-paper-cups-paper-trays-app-china"
+  }
+]

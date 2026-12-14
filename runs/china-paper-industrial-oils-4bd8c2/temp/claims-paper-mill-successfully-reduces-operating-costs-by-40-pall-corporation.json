@@ -1,0 +1,18 @@
+[
+  {
+    "claim": "Filtration cost reduction is not lubricant volume reduction.",
+    "stance": "neutral",
+    "stance_target": "Annual oil demand must distinguish inventory, service interval, leakage, filters, grease and fuel",
+    "evidence_type": "anecdotal",
+    "scope_conditions": "Manufacturer-specific examples or laboratory data, not China-wide annual intensity",
+    "quoted_support": "By utilizing Pall Surpalon filter technology, the paper mill achieved a 40% reduction in spending on lubrication system filtration.",
+    "numbers": [],
+    "entities": [
+      "paper-mill-successfully-reduces-operating-costs-by-40-pall-corporation"
+    ],
+    "time_period": "source-specific",
+    "region": "global/not China-specific",
+    "confidence": "medium",
+    "source_note_id": "paper-mill-successfully-reduces-operating-costs-by-40-pall-corporation"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "claim": "Dongguan16 paper machines5.25Mt design paper capacity",
+    "quoted_support": "16 PMs of total annual design production capacity of 5.25 million tonnes",
+    "numbers": [
+      "16 PMs",
+      "5.25 million tonnes"
+    ],
+    "stance": "neutral",
+    "stance_target": "Physical mill capacity and geography",
+    "evidence_type": "statistical",
+    "scope_conditions": "Company website snapshot; group includes overseas except Dongguan-specific data",
+    "entities": [
+      "Nine Dragons"
+    ],
+    "time_period": "FY2026/current December2026 snapshot",
+    "region": "China or global group as stated",
+    "confidence": "high",
+    "source_note_id": "dongguan-base-nine-dragons-paper-holdings-limited"
+  },
+  {
+    "claim": "Dongguan woodpulp capacity0.6Mt",
+    "quoted_support": "0.6 million tpa of wood pulp capacity",
+    "numbers": [
+      "0.6 million tpa"
+    ],
+    "stance": "neutral",
+    "stance_target": "Physical mill capacity and geography",
+    "evidence_type": "statistical",
+    "scope_conditions": "Company website snapshot; group includes overseas except Dongguan-specific data",
+    "entities": [
+      "Nine Dragons"
+    ],
+    "time_period": "FY2026/current December2026 snapshot",
+    "region": "China or global group as stated",
+    "confidence": "high",
+    "source_note_id": "dongguan-base-nine-dragons-paper-holdings-limited"
+  },
+  {
+    "claim": "Dongguan wood fibre capacity0.21Mt",
+    "quoted_support": "0.21 million tpa of wood fibre capacity",
+    "numbers": [
+      "0.21 million tpa"
+    ],
+    "stance": "neutral",
+    "stance_target": "Physical mill capacity and geography",
+    "evidence_type": "statistical",
+    "scope_conditions": "Company website snapshot; group includes overseas except Dongguan-specific data",
+    "entities": [
+      "Nine Dragons"
+    ],
+    "time_period": "FY2026/current December2026 snapshot",
+    "region": "China or global group as stated",
+    "confidence": "high",
+    "source_note_id": "dongguan-base-nine-dragons-paper-holdings-limited"
+  }
+]

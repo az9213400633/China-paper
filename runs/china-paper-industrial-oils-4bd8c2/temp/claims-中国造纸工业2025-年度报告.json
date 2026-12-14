@@ -1,0 +1,277 @@
+[
+  {
+    "claim": "2025 paper and board production was141.35 Mt",
+    "quoted_support": "纸及纸板产量14135 万吨，较上年增长3.74％",
+    "numbers": [
+      "14135万吨",
+      "3.74%"
+    ],
+    "stance": "neutral",
+    "stance_target": "China industry size",
+    "evidence_type": "statistical",
+    "scope_conditions": "CPA 2025 survey, output not capacity",
+    "entities": [
+      "China Paper Association"
+    ],
+    "time_period": "2025",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "中国造纸工业2025-年度报告"
+  },
+  {
+    "claim": "CPA estimates about2600 paper/board producers",
+    "quoted_support": "2025 年全国纸及纸板生产企业约\n2600 家",
+    "numbers": [
+      "2600"
+    ],
+    "stance": "neutral",
+    "stance_target": "China industry size",
+    "evidence_type": "statistical",
+    "scope_conditions": "CPA 2025 survey, output not capacity",
+    "entities": [
+      "China Paper Association"
+    ],
+    "time_period": "2025",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "中国造纸工业2025-年度报告"
+  },
+  {
+    "claim": "Economic enterprise sample covers2553 enterprises",
+    "quoted_support": "据统计2553 家造纸生产企业，2025 年1—12 月营业收入8062\n亿元",
+    "numbers": [
+      "2553",
+      "8062亿元"
+    ],
+    "stance": "neutral",
+    "stance_target": "China industry size",
+    "evidence_type": "statistical",
+    "scope_conditions": "CPA 2025 survey, output not capacity",
+    "entities": [
+      "China Paper Association"
+    ],
+    "time_period": "2025",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "中国造纸工业2025-年度报告"
+  },
+  {
+    "claim": "730 sampled enterprises were loss making",
+    "quoted_support": "亏损\n企业有730 家，占28.59％",
+    "numbers": [
+      "730",
+      "28.59%"
+    ],
+    "stance": "neutral",
+    "stance_target": "China industry size",
+    "evidence_type": "statistical",
+    "scope_conditions": "CPA 2025 survey, output not capacity",
+    "entities": [
+      "China Paper Association"
+    ],
+    "time_period": "2025",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "中国造纸工业2025-年度报告"
+  },
+  {
+    "claim": "Pulp output97.94 Mt",
+    "quoted_support": "2025 年全国纸浆生产总量9794\n万吨，较上年增长3.60％",
+    "numbers": [
+      "9794万吨"
+    ],
+    "stance": "neutral",
+    "stance_target": "China industry size",
+    "evidence_type": "statistical",
+    "scope_conditions": "CPA 2025 survey, output not capacity",
+    "entities": [
+      "China Paper Association"
+    ],
+    "time_period": "2025",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "中国造纸工业2025-年度报告"
+  },
+  {
+    "claim": "Wood pulp output27.49 Mt",
+    "quoted_support": "木浆2749 万吨，较上年增长\n4.68％",
+    "numbers": [
+      "2749万吨"
+    ],
+    "stance": "neutral",
+    "stance_target": "China industry size",
+    "evidence_type": "statistical",
+    "scope_conditions": "CPA 2025 survey, output not capacity",
+    "entities": [
+      "China Paper Association"
+    ],
+    "time_period": "2025",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "中国造纸工业2025-年度报告"
+  },
+  {
+    "claim": "Recycled pulp output65.26 Mt",
+    "quoted_support": "再生纸浆6526 万吨，较上年增长3.29％",
+    "numbers": [
+      "6526万吨"
+    ],
+    "stance": "neutral",
+    "stance_target": "China industry size",
+    "evidence_type": "statistical",
+    "scope_conditions": "CPA 2025 survey, output not capacity",
+    "entities": [
+      "China Paper Association"
+    ],
+    "time_period": "2025",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "中国造纸工业2025-年度报告"
+  },
+  {
+    "claim": "Nonwood pulp output5.19 Mt",
+    "quoted_support": "非木浆519\n万吨，较上年增长1.76％",
+    "numbers": [
+      "519万吨"
+    ],
+    "stance": "neutral",
+    "stance_target": "China industry size",
+    "evidence_type": "statistical",
+    "scope_conditions": "CPA 2025 survey, output not capacity",
+    "entities": [
+      "China Paper Association"
+    ],
+    "time_period": "2025",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "中国造纸工业2025-年度报告"
+  },
+  {
+    "claim": "Pulp consumption128.91 Mt",
+    "quoted_support": "2025 年全国纸浆消耗总量12891 万吨，较上年增长3.83％",
+    "numbers": [
+      "12891万吨"
+    ],
+    "stance": "neutral",
+    "stance_target": "China industry size",
+    "evidence_type": "statistical",
+    "scope_conditions": "CPA 2025 survey, output not capacity",
+    "entities": [
+      "China Paper Association"
+    ],
+    "time_period": "2025",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "中国造纸工业2025-年度报告"
+  },
+  {
+    "claim": "Domestic waste paper use71.95 Mt",
+    "quoted_support": "2025 年利用国内回收废纸总量7195 万吨",
+    "numbers": [
+      "7195万吨"
+    ],
+    "stance": "neutral",
+    "stance_target": "China industry size",
+    "evidence_type": "statistical",
+    "scope_conditions": "CPA 2025 survey, output not capacity",
+    "entities": [
+      "China Paper Association"
+    ],
+    "time_period": "2025",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "中国造纸工业2025-年度报告"
+  },
+  {
+    "claim": "Eastern China accounted for64.4% of output",
+    "quoted_support": "纸及纸板产量占全国纸及纸板产量比例为64.4％",
+    "numbers": [
+      "64.4%"
+    ],
+    "stance": "neutral",
+    "stance_target": "China industry size",
+    "evidence_type": "statistical",
+    "scope_conditions": "CPA 2025 survey, output not capacity",
+    "entities": [
+      "China Paper Association"
+    ],
+    "time_period": "2025",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "中国造纸工业2025-年度报告"
+  },
+  {
+    "claim": "19 provinces over1Mt represented97.99% of output",
+    "quoted_support": "19 个省（区、市）纸及纸板产量超过100 万吨，产量合计13851\n万吨，占全国纸及纸板总产量的97.99％",
+    "numbers": [
+      "19",
+      "13851万吨",
+      "97.99%"
+    ],
+    "stance": "neutral",
+    "stance_target": "China industry size",
+    "evidence_type": "statistical",
+    "scope_conditions": "CPA 2025 survey, output not capacity",
+    "entities": [
+      "China Paper Association"
+    ],
+    "time_period": "2025",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "中国造纸工业2025-年度报告"
+  },
+  {
+    "claim": "Tissue output13.15 Mt",
+    "quoted_support": "2025 年生活用纸生产量1315 万吨，较上年增长4.37％",
+    "numbers": [
+      "1315万吨"
+    ],
+    "stance": "neutral",
+    "stance_target": "China industry size",
+    "evidence_type": "statistical",
+    "scope_conditions": "CPA 2025 survey, output not capacity",
+    "entities": [
+      "China Paper Association"
+    ],
+    "time_period": "2025",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "中国造纸工业2025-年度报告"
+  },
+  {
+    "claim": "Specialty paper output5.10 Mt",
+    "quoted_support": "2025 年特种纸及纸板生产量510 万吨，较上年增长5.15％",
+    "numbers": [
+      "510万吨"
+    ],
+    "stance": "neutral",
+    "stance_target": "China industry size",
+    "evidence_type": "statistical",
+    "scope_conditions": "CPA 2025 survey, output not capacity",
+    "entities": [
+      "China Paper Association"
+    ],
+    "time_period": "2025",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "中国造纸工业2025-年度报告"
+  },
+  {
+    "claim": "Corrugating medium output32.55 Mt",
+    "quoted_support": "2025 年瓦楞原纸生产量3255 万吨，较上年增长3.50％",
+    "numbers": [
+      "3255万吨"
+    ],
+    "stance": "neutral",
+    "stance_target": "China industry size",
+    "evidence_type": "statistical",
+    "scope_conditions": "CPA 2025 survey, output not capacity",
+    "entities": [
+      "China Paper Association"
+    ],
+    "time_period": "2025",
+    "region": "China",
+    "confidence": "high",
+    "source_note_id": "中国造纸工业2025-年度报告"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "claim": "2024年浙江省造纸行业机制纸及纸板产量呈现波动上升趋势，全年累计达到1876.3万t，同比增长7.4%(见表1)。",
+    "stance": "neutral",
+    "stance_target": "Regional concentration of paper production",
+    "evidence_type": "statistical",
+    "scope_conditions": "Zhejiang above-scale provincial statistics, distinct from national association series",
+    "quoted_support": "2024年浙江省造纸行业机制纸及纸板产量呈现波动上升趋势，全年累计达到1876.3万t，同比增长7.4%(见表1)。",
+    "numbers": [],
+    "entities": [
+      "Zhejiang",
+      "Jiaxing",
+      "Quzhou"
+    ],
+    "time_period": "2024",
+    "region": "Zhejiang China",
+    "confidence": "high",
+    "source_note_id": "浙江省造纸行业2024年运行报告-纸业观察网-资讯中心"
+  },
+  {
+    "claim": "嘉兴以24家企业贡献689.03万t产量(占全省36.72%)，产能规模居首;衢州凭借41家企业产出372.09万t(占全省19.83%)，企业数量最多但单产效率低于嘉兴。",
+    "stance": "neutral",
+    "stance_target": "Regional concentration of paper production",
+    "evidence_type": "statistical",
+    "scope_conditions": "Zhejiang above-scale provincial statistics, distinct from national association series",
+    "quoted_support": "嘉兴以24家企业贡献689.03万t产量(占全省36.72%)，产能规模居首;衢州凭借41家企业产出372.09万t(占全省19.83%)，企业数量最多但单产效率低于嘉兴。",
+    "numbers": [],
+    "entities": [
+      "Zhejiang",
+      "Jiaxing",
+      "Quzhou"
+    ],
+    "time_period": "2024",
+    "region": "Zhejiang China",
+    "confidence": "high",
+    "source_note_id": "浙江省造纸行业2024年运行报告-纸业观察网-资讯中心"
+  },
+  {
+    "claim": "2024年浙江省机制纸及纸板产量居前十位的造纸企业合计生产机制纸及纸板产量1165.98万t，占全省总产量的62.14%(见表3)。",
+    "stance": "neutral",
+    "stance_target": "Regional concentration of paper production",
+    "evidence_type": "statistical",
+    "scope_conditions": "Zhejiang above-scale provincial statistics, distinct from national association series",
+    "quoted_support": "2024年浙江省机制纸及纸板产量居前十位的造纸企业合计生产机制纸及纸板产量1165.98万t，占全省总产量的62.14%(见表3)。",
+    "numbers": [],
+    "entities": [
+      "Zhejiang",
+      "Jiaxing",
+      "Quzhou"
+    ],
+    "time_period": "2024",
+    "region": "Zhejiang China",
+    "confidence": "high",
+    "source_note_id": "浙江省造纸行业2024年运行报告-纸业观察网-资讯中心"
+  },
+  {
+    "claim": "浙江山鹰纸业以244.49万t产量居首，宁波亚洲浆纸业以228.00万t紧随其后，2家企业合计占前十强总产量的40.5%，形成明显的第一梯队，产品结构以包装用纸为主。",
+    "stance": "neutral",
+    "stance_target": "Regional concentration of paper production",
+    "evidence_type": "statistical",
+    "scope_conditions": "Zhejiang above-scale provincial statistics, distinct from national association series",
+    "quoted_support": "浙江山鹰纸业以244.49万t产量居首，宁波亚洲浆纸业以228.00万t紧随其后，2家企业合计占前十强总产量的40.5%，形成明显的第一梯队，产品结构以包装用纸为主。",
+    "numbers": [],
+    "entities": [
+      "Zhejiang",
+      "Jiaxing",
+      "Quzhou"
+    ],
+    "time_period": "2024",
+    "region": "Zhejiang China",
+    "confidence": "high",
+    "source_note_id": "浙江省造纸行业2024年运行报告-纸业观察网-资讯中心"
+  },
+  {
+    "claim": "前十强中7家企业主营箱纸板、瓦楞原纸等包装用纸，其中浙江山鹰纸业、宁波亚洲浆纸业、景兴纸业3家大型包装用纸企业产量占比达54.8%。",
+    "stance": "neutral",
+    "stance_target": "Regional concentration of paper production",
+    "evidence_type": "statistical",
+    "scope_conditions": "Zhejiang above-scale provincial statistics, distinct from national association series",
+    "quoted_support": "前十强中7家企业主营箱纸板、瓦楞原纸等包装用纸，其中浙江山鹰纸业、宁波亚洲浆纸业、景兴纸业3家大型包装用纸企业产量占比达54.8%。",
+    "numbers": [],
+    "entities": [
+      "Zhejiang",
+      "Jiaxing",
+      "Quzhou"
+    ],
+    "time_period": "2024",
+    "region": "Zhejiang China",
+    "confidence": "high",
+    "source_note_id": "浙江省造纸行业2024年运行报告-纸业观察网-资讯中心"
+  }
+]
